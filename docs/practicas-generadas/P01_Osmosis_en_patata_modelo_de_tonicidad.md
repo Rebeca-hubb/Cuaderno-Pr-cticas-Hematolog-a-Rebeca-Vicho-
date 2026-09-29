@@ -106,28 +106,28 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 - **Nombre y apellidos:** Rebeca Vicho Píriz
 - **Fecha real de realización:** 29/09/2026
 - **Grupo:** 2º LCB
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
-
+- **Pareja de trabajo, si procede:** Trabajo en pareja (Cristina Manzano y Rebeca Vicho)
+- **Rol o tarea principal:** Técnico que crea los medios hipertónico y hipotónico.
+- **Modalidad realmente realizada:** Real autorizada, se trata de una práctica que tiene como objetivo observar el proceso de osmosis a partir de una patata y dos disoluciones, una con agua destilada (medio hipotónico) y, la otra, con agua destilada y NaCl al 5% (medio hipertónico) para después observar sus células.
+- **Código o descripción del material/dataset:** Patata, sal, agua destilada, probeta, microscopio, papel de filtro, balanza, vasos de precipitado, parafilm, cuchillo, pinzas, regla y rotulador permanente.
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 8.1 Verificación previa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad asignada | [Completa] |
+| Autorización o modalidad asignada | Real autorizada |
 | PNT, fuente o material docente consultado | [Completa; indica versión si consta] |
-| Equipo/material realmente utilizado | [Completa o «No aplica»] |
-| Medidas de seguridad aplicadas | [Completa o «No aplica»] |
-| Condición de los datos (real/simulada/documental) | [Completa] |
+| Equipo/material realmente utilizado | Guantes, bata, patata, sal, agua destilada, probeta, microscopio, papel de filtro, balanza, vasos de precipitado, parafilm, cuchillo, pinzas, regla, varilla, vidrio de reloj, cucharilla y rotulador permanente. |
+| Medidas de seguridad aplicadas | Barreras físicas (EPI: bata y guantes) |
+| Condición de los datos (real/simulada/documental) | Real |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+La hipótesis que planteo es que, al introducir 3 piezas de igual tamaño tanto en un medio hipotónico como en un medio hipertónico se producirá el fenómeno de osmosis en las células de la patata. 
+Este proceso quiere decir que, de forma resumida, el medio intracelular y extracelular tiende a igualar presiones (concentraciones), así, si las células se encuentran en un medio hipotónico, el agua que está fuera de ellas tenderá a entran, aumentando su tamaño, ya que se hinchan. Sin embargo, de manera contraria, si las células se encuentran en un medio hipertónico habrá más concentración en el exterior que en el interior de las células, tendiendo el agua intracelular a salir hacia el exterior, quedando las células de menor tamaño porque están deshidratadas.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -135,9 +135,9 @@ Indica qué esperas observar o resolver. Si trabajas con datos simulados o docum
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Identificación y procedencia | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Identificación y procedencia | Carrefour | Sí  | Se encuentra en buen estado y permite su buena utilización en la práctica |
 | Material, imagen o datos legibles | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Gestión de residuos generados | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Gestión de residuos generados | [Completa] | Sí| Cada residuo se eliminó de forma correcta y en el lugar que correspondía |
 
 ### 9.2 Registro de observaciones o cálculos
 
