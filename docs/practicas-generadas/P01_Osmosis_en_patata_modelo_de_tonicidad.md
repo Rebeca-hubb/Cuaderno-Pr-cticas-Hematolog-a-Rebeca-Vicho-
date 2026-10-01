@@ -187,6 +187,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01/P01_03_pesada_inmersion.jpg)
+![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01/P01_03.1_pesada_inmersion.jpg)
 
 *Figura 3. Grupos identificados al inicio de la inmersión en agua destilada y NaCl al 5 %.*
 
