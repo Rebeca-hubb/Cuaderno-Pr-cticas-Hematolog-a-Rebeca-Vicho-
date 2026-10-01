@@ -151,7 +151,7 @@ Este proceso quiere decir que, de forma resumida, el medio intracelular y extrac
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
 
-[Escribe aquí el resultado principal.]
+El resultado, tal como se observa en los datos del apartado "9.2 Registro de observaciones o cálculos", solo ha cumplido las expectativas en el medio hipertónico, donde, aunque en vez de 
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
