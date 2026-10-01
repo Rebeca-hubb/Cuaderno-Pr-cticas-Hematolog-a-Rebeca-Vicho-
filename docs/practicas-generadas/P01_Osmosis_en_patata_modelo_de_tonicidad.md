@@ -143,10 +143,10 @@ Este proceso quiere decir que, de forma resumida, el medio intracelular y extrac
 
 | Observación, variable o cálculo | Dato/evidencia | Comentario |
 |---|---|---|
-| Peso inicial de las piezas antes de sumergirlas en el medio hipotónico | [Completa] | [Completa] |
-| Peso final de las piezas después de sumergirlas en el medio hipotónico | [Completa] | [Completa] |
-| Peso inicial de las piezas antes de sumergirlas en el medio hipertónico | [Completa] | [Completa] |
-| Peso final de las piezas después de sumergirlas en el medio hipertónico | [Completa] | [Completa] |
+| Peso inicial de las piezas antes de sumergirlas en el medio hipotónico | 21,47g | Se pesaron las 3 piezas de patata del mismo tamaño secando cada una 4 veces por cada lado |
+| Peso final de las piezas después de sumergirlas en el medio hipotónico | 20,01g | Se pesaron las 3 piezas de patata secando cada una 4 veces por cada lado, debería haber aumentado de tamaño con respecto al peso inicial |
+| Peso inicial de las piezas antes de sumergirlas en el medio hipertónico | 20,39g | Se pesaron las 3 piezas de patata del mismo tamaño secando cada una 4 veces por cada lado |
+| Peso final de las piezas después de sumergirlas en el medio hipertónico | 14,76 | Se pesaron las 3 piezas de patata secando cada una 4 veces por cada lado, ocurrió lo esperado ya que tienen un peso considerable menor al inicial en este mismo medio |
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
