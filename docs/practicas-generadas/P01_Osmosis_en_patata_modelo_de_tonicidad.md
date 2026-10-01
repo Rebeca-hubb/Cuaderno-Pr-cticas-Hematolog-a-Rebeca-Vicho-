@@ -117,7 +117,7 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 | Comprobación | Registro |
 |---|---|
 | Autorización o modalidad asignada | Real autorizada |
-| PNT, fuente o material docente consultado | [Completa; indica versión si consta] |
+| PNT, fuente o material docente consultado | UT Southwestern Medical Center, Osmosis Demonstration Lab (PDF)(https://www.utsouthwestern.edu/media/other-activities/251270osmodemo.pdf) |
 | Equipo/material realmente utilizado | Guantes, bata, patata, sal, agua destilada, probeta, microscopio, papel de filtro, balanza, vasos de precipitado, parafilm, cuchillo, pinzas, regla, varilla, vidrio de reloj, cucharilla y rotulador permanente. |
 | Medidas de seguridad aplicadas | Barreras físicas (EPI: bata y guantes) |
 | Condición de los datos (real/simulada/documental) | Real |
@@ -136,17 +136,17 @@ Este proceso quiere decir que, de forma resumida, el medio intracelular y extrac
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
 | Identificación y procedencia | Carrefour | Sí  | Se encuentra en buen estado y permite su buena utilización en la práctica |
-| Material, imagen o datos legibles | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Gestión de residuos generados | [Completa] | Sí| Cada residuo se eliminó de forma correcta y en el lugar que correspondía |
+| Material, imagen o datos legibles | Los materiales utilizados anteriormente | Sí | Se utilizaron los materiales ya mencionados según dicta la práctica |
+| Gestión de residuos generados | Se tiene que eliminar las piezas de patatas, el material fungible, el material de vidrio y las soluciones de preparación del medio hipotónico y del hipertónico | Sí | Cada residuo se eliminó de forma correcta y en el lugar que correspondía: las piezas de patatas al contenedor de residuos asimilables a urbanos, igual que el material fungible como el papel de filtro; el material de vidrio se lavó y el residuo de las soluciones se desechó por el desagüe |
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Comentario |
 |---|---|---|
-| [Registro 1] | [Completa] | [Completa] |
-| [Registro 2] | [Completa] | [Completa] |
-| [Registro 3] | [Completa] | [Completa] |
-
+| Peso inicial de las piezas antes de sumergirlas en el medio hipotónico | [Completa] | [Completa] |
+| Peso final de las piezas después de sumergirlas en el medio hipotónico | [Completa] | [Completa] |
+| Peso inicial de las piezas antes de sumergirlas en el medio hipertónico | [Completa] | [Completa] |
+| Peso final de las piezas después de sumergirlas en el medio hipertónico | [Completa] | [Completa] |
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
