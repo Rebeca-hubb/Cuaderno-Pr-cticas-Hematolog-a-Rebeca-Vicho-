@@ -201,7 +201,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/P01_04_retirada_pesada_final.jpg)
+![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/04_retirada_pesada_final.jpg)
 
 *Figura 4. Pesada final de los grupos, manteniendo separados los dos medios.*
 
@@ -266,9 +266,9 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Agrupamiento | Pareja |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | (https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#91-comprobaci%C3%B3n-de-calidad) |
-| Resultado | (https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#93-resultado-principal) |
+| Controles | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#91-comprobaci%C3%B3n-de-calidad |
+| Resultado | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#93-resultado-principal |
 | Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Incidencias y acciones | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
