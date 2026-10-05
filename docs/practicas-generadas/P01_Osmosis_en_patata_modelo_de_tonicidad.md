@@ -267,7 +267,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | (https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#91-comprobaci%C3%B3n-de-calidad) |
-| Resultado | [Resume o enlaza al apartado 9.3] |
+| Resultado | (https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#93-resultado-principal) |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
 | Ruta de residuos | [Completa o «No aplica»] |
