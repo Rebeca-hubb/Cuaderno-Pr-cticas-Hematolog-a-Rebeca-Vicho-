@@ -146,12 +146,15 @@ Este proceso quiere decir que, de forma resumida, el medio intracelular y extrac
 | Peso inicial de las piezas antes de sumergirlas en el medio hipotónico | 21,47g | Se pesaron las 3 piezas de patata del mismo tamaño secando cada una 4 veces por cada lado |
 | Peso final de las piezas después de sumergirlas en el medio hipotónico | 20,01g | Se pesaron las 3 piezas de patata secando cada una 4 veces por cada lado, debería haber aumentado de tamaño con respecto al peso inicial |
 | Peso inicial de las piezas antes de sumergirlas en el medio hipertónico | 20,39g | Se pesaron las 3 piezas de patata del mismo tamaño secando cada una 4 veces por cada lado |
-| Peso final de las piezas después de sumergirlas en el medio hipertónico | 14,76 | Se pesaron las 3 piezas de patata secando cada una 4 veces por cada lado, ocurrió lo esperado ya que tienen un peso considerable menor al inicial en este mismo medio |
+| Peso final de las piezas después de sumergirlas en el medio hipertónico | 14,76g | Se pesaron las 3 piezas de patata secando cada una 4 veces por cada lado, ocurrió lo esperado ya que tienen un peso considerable menor al inicial en este mismo medio |
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
 
-El resultado, tal como se observa en los datos del apartado "9.2 Registro de observaciones o cálculos", solo ha cumplido las expectativas en el medio hipertónico, donde, aunque en vez de 
+El resultado, tal como se observa en los datos del apartado "9.2 Registro de observaciones o cálculos", solo ha cumplido las expectativas en el medio hipertónico, donde se puede ver que ha perdido bastante peso en comparación con los trozos de patatas pesados al inicio de la práctica, observándose el proceso de osmosis perfectamente.
+Ahora bien, en el caso del medio hipotónico no ha dado los resultados esperados, obteniendo un peso algo menos al peso inicial, cuando se esperaba lo contrario, que pesara más.
+Esto puede deberse a múltiples factores, como el tiempo transcurrido indicado en el apartado "11. Incidencias, errores y medidas correctoras". Pero no es el único, ya que otro factor muy relevante sería el que la patata puede haber liberado otras sustancias que hayan cambiado el medio, como azúcares, sales u otros componentes.
+Por lo tanto, aunque es verdad que se nota la diferencia de pesos y en el medio con NaCl al 5% perdió mucho más que en el medio con agua destilada, este último no debería haber reaccionado de esta forma. 
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -218,14 +221,14 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
-|---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| El medio hipotónico no ha dado el resultado esperado | Tiempo transcurrido hasta el desenlace de la práctica u otros factores descritos en el apartado 9 | Buscar la causa en internet y anotarlo para futuros experimentos | Sí |
+| No han estado 24 horas como bien dice el procedimiento, han estado 48 horas | Falta de clases antes de las 48 horas | Ninguna medida aplicada ni propuesta | Sí |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta el cambio de masa observado en patata mediante la ósmosis y la tonicidad de los medios hipotónico e hipertónico. Explica qué patrón respaldan los datos, usa los controles y evidencias, y reconoce que el tejido vegetal es solo un modelo conceptual. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+................................................................................
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -260,7 +263,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Identificador de práctica | `P01` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA03 / CE03.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | Pareja |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume o enlaza al apartado 9.1] |
