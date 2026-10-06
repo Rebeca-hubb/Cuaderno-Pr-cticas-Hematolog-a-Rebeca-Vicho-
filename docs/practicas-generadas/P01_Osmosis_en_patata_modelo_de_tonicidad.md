@@ -288,7 +288,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Materiales, equipo o fuente usados |patata cruda; NaCl; agua destilada; balanza; probeta de 100 mL; dos vasos de precipitados o recipientes transparentes con tapa (capacidad mínima 150 mL); bisturí o cuchilla similar; tabla de corte; regla; pinzas; papel absorbente; etiquetas y rotulador. Usa el bisturí o la cuchilla únicamente bajo supervisión docente y con la protección indicada por el centro. Uso de IA para ampliar conocimientos |
 | Controles | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#91-comprobaci%C3%B3n-de-calidad |
 | Resultado | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#93-resultado-principal |
-| Interpretación | [Resume o enlaza al apartado 12] |
+| Interpretación | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s |
 | Incidencias y acciones | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante |
 | Ruta de residuos | Todos los residuos se consideran asimilables a urbanos |
 | Estado de entrega | Pendiente de revisión |
