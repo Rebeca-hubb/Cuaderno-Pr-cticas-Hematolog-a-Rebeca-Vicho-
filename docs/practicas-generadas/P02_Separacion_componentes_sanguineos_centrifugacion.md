@@ -115,7 +115,7 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 - **Pareja de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal:** Técnico de laboratorio que centrifuga una muestra de sangre y separación del plasma en dicha muestra.
 - **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Código o descripción del material/dataset:** Código muestra de sangre: E001026048646
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
