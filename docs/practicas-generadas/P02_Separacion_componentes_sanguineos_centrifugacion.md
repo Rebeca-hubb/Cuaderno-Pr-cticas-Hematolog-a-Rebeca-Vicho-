@@ -175,6 +175,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/P02_01_muestra_puesto.jpg)
+![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/P02_01_muestra_puesto2.jpg)
 
 *Figura 1. Preparación de la muestra docente y el puesto, con cualquier dato del donante fuera de encuadre.*
 
@@ -185,7 +186,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Verificación previa de integridad y compatibilidad del tubo de 16 × 100 mm, el adaptador y el rotor; identifica si los parámetros proceden del PNT local o de la referencia OMS.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.](../assets/P02/P02_02_comprobacion_equipo.jpg)
+![Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.](../assets/P02/P02_02_comprobacion_equipo.jpg) 
 
 *Figura 2. Equipo y tubo comprobados antes del giro; protege cualquier identificador de la muestra.*
 
