@@ -123,8 +123,8 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización de muestra real y código anónimo | [Completa sin datos del donante] |
-| Procedimiento de centrifugación aplicado | Protocolo de la OMS: (https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) |
+| Autorización de muestra real y código anónimo | Código muestra de sangre del Banco de sangre de Mérida: E001026048646 |
+| Procedimiento de centrifugación aplicado | Protocolo de la OMS: [OMS, *Use of anticoagulants in diagnostic laboratory investigations*, WHO/DIL/LAB/99.1 Rev. 2](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) |
 | Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] |
 | Compatibilidad tubo–rotor–centrífuga | [Marca/referencia del tubo, modelo, rotor y adaptador] |
 | RCF, tiempo, temperatura y freno aplicados | 2000/3000 rpm durante mínimo 15min; temperatura de 15ºC a 24ºC |
