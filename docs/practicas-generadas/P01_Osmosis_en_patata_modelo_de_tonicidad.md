@@ -155,7 +155,7 @@ El resultado, tal como se observa en los datos del apartado "9.2 Registro de obs
 Ahora bien, en el caso del medio hipotónico no ha dado los resultados esperados, obteniendo un peso algo menos al peso inicial, cuando se esperaba lo contrario, que pesara más.
 Esto puede deberse a múltiples factores, como el tiempo transcurrido indicado en el apartado "11. Incidencias, errores y medidas correctoras". Pero no es el único, ya que otro factor muy relevante sería el que la patata puede haber liberado otras sustancias que hayan cambiado el medio, como azúcares, sales u otros componentes.
 Por lo tanto, aunque es verdad que se nota la diferencia de pesos y en el medio con NaCl al 5% perdió mucho más que en el medio con agua destilada, este último no debería haber reaccionado de esta forma. 
-
+Esta conclusión ha sido reflexionada con la ayuda de IA.
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases principales del procedimiento y el resultado final. Incorpora solo imágenes cuya captura y publicación estén autorizadas. Identifica si cada evidencia es propia, de demostración, simulada o documental; no atribuyas al alumnado imágenes que no haya generado.
@@ -228,13 +228,30 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 Interpreta el cambio de masa observado en patata mediante la ósmosis y la tonicidad de los medios hipotónico e hipertónico. Explica qué patrón respaldan los datos, usa los controles y evidencias, y reconoce que el tejido vegetal es solo un modelo conceptual. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-................................................................................
+El cambio de masa observado en la patata mediante la ósmosis se especifican detalladamente en el apartado 9.3 "Resultado principal", donde se realiza la interpretación de los resultados obtenidos y el porqué ha sido así. 
+En cuanto a la tonicidad de los medios, se ha observado que se encuentran turbios, debido a las sustancias que liberaron las patatas y desprenden un olor anormal en comparación con lo inoloro del agua destilada al comenzar la práctica. 
+Además, algo que no se tuvo en cuenta anteriormente fue el tejido vegetal, importante en el proceso de osmosis, ya que la pared de las células vegetales hace que la osmosis no se realice de igual manera que en las células animales. Esta pared hace que el fenómeno mencionado se lleve a cabo de una manera más "leve", hinchándose pero sin llegar lisarse, o deshidratándose en menor medida.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+Teniendo en cuenta que el objetivo que plantea la práctica es: 
+- explicar el fundamento de la actividad;
+- seguir el flujo de trabajo permitido para la modalidad asignada;
+- registrar observaciones y evidencias con trazabilidad;
+- distinguir datos observados, simulados e inferencias; y
+- comunicar una conclusión proporcionada a la evidencia.
+Como se indica en el apartado 3, se puede decir que sí alcancé el objetivo, ya que:
+- El fundamento de la actividad se basa en la osmosis, evidenciando la explicación en apartados anteriores y con datos obtenidos de la práctica.
+- Además, tras leer el procedimiento, completé con éxito y con ayuda de mi compañera el flujo de trabajo.
+- Todas las observaciones y evidencias se anotaron durante y tras la práctica, así como las imágenes, apoyo importante para asegurar la trazabilidad del proceso completo.
+- Siguiendo con los puntos que debo haber completado al final de esta práctica, distinguir datos observados, simulados e inferencias ha resultado sencillo, ya que son conceptos que durante el trabajo quedan claros.
+- Finalmente, puedo decir que la conclusión también cumple los requisitos que se piden, cumpliendo a su vez esta finalidad.
+
+Las limitaciones de la práctica se basan en que se ha utilizado material vegetal y disoluciones de aula. Otra de las limitaciones ha sido la falta de clases tras 24 horas, modificando el resultado de la práctica.
+
+Todo esto, además de ser respaldado por las evidencias y datos que en este cuaderno se facilitan, también el apoyo de la inteligencia artificial ha sido de gran ayuda para esas explicaciones que requieren algo más de investigación.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -242,33 +259,36 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué parte del procedimiento te ha resultado más compleja y cómo lo solucionaste o afrontaste?
 
-   [Respuesta del alumnado]
+   Lo más complejo me resultó realizar el corte de la patata, que si bien no era complicada, hubo fallos y se volvió a realizar, empleando mucho tiempo en esta primera parte.
 
 **2. Interpretación:** ¿Qué ha ocurrido en la patata tras 24 horas en las diferentes soluciones? ¿Por qué?
 
-   [Respuesta del alumnado]
+  Teniendo en cuenta que estuvieron 48 horas en lugar de 24 horas, la patata en medio hipertónico perdió mucho peso (27,6% del peso inicial), indicando que se produjo el fenómeno de osmosis; sin embargo, en el medio hipotónico perdió peso (6,8% del peso inicial) que, aunque fue poco, debería haber ganado siguiendo la teoría del fenómeno.
 
 **3. Conclusiones:** Relaciona los fenómenos osmóticos con el resultado de tu práctica.
 
-   [Respuesta del alumnado]
+   Estas conclusiones se resumen en que, según los fenómenos osmóticos, la patata debería haber disminuido considerablemente de peso en el medio hipertónico (concuerda con lo ocurrido) y en el medio hipotónico debería haber aumentado de peso (no concuerda con lo ocurrido). Las posibles razones sobre esto último se detallan en el apartado 9.3.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica se basa en el mismo principio? Justifica o explica tu respuesta.
 
-   [Respuesta del alumnado]
+   Esta técnica es llamada resistencia osmótica eritrocitaria. 
+   Consiste en estudiar cómo reaccionan los glóbulos rojos ante distintas concentraciones de NaCl. 
+   Se lleva a cabo en varios tubos con concentraciones progresivamente menores de NaCl y se añade una muestra de sangre, si el medio es isotónico los eritrocitos no se ven alterados, si el medio es hipotónico aumentaría el volumen de los glóbulos rojos, y si el medio es muy hipotónico se puede producir hemólisis.
+   La prueba permite determinar a qué concentración de NaCl comienza la hemólisis y a cuál termina.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P01` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 29/09/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.c` |
 | Agrupamiento | Pareja |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Modalidad y origen de evidencia | Modelo didáctico no hematológico.  |
+| Materiales, equipo o fuente usados |patata cruda; NaCl; agua destilada; balanza; probeta de 100 mL; dos vasos de precipitados o recipientes transparentes con tapa (capacidad mínima 150 mL); bisturí o cuchilla similar; tabla de corte; regla; pinzas; papel absorbente; etiquetas y rotulador. Usa el bisturí o la cuchilla únicamente bajo supervisión docente y con la protección indicada por el centro. Uso de IA para ampliar conocimientos |
 | Controles | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#91-comprobaci%C3%B3n-de-calidad |
 | Resultado | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#93-resultado-principal |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos | Todos los residuos se consideran asimilables a urbanos |
+| Estado de entrega | Pendiente de revisión |
