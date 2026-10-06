@@ -201,7 +201,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/04_retirada_pesada_final.jpg)
+![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/04_retirada_pesada_finalhipo.jpg)
+![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/04_retirada_pesada_finalhiper.jpg)
 
 *Figura 4. Pesada final de los grupos, manteniendo separados los dos medios.*
 
