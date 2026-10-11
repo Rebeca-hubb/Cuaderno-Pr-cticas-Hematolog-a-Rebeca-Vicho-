@@ -66,7 +66,7 @@ Confirma autorización y evaluación de riesgos → consulta el PNT local o, si 
 
 **PNT y procedimiento de referencia (base y alcance):** Si existe PNT local vigente, síguelo. Si no existe, toma como protocolo de centrifugación la [OMS, *Use of anticoagulants in diagnostic laboratory investigations*, WHO/DIL/LAB/99.1 Rev. 2](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1), p. 8: sangre con EDTA a 2000–3000 × g durante al menos 15 min; para separar plasma, mantener 15–24 °C. Usa el [manual de bioseguridad de laboratorio de la OMS, 4.ª edición](https://www.who.int/publications/i/item/9789240011311) como fuente para evaluar riesgos y definir medidas de bioseguridad, junto con los requisitos del centro. La [European Vaccine Initiative, *SOP Whole Blood Processing*, apartado 7.4](https://www.euvaccine.eu/_files/ugd/e40e76_8f643d61e49c4e8d80ef8150edfa056a.pdf), sirve de referencia complementaria para el trasvase: sus ajustes de 1300 × g (BD) o 2500 × g (Sarstedt), 10 min, corresponden a tubos concretos y no sustituyen el protocolo OMS si no hay PNT local. El segundo giro de esa SOP para plasma libre de plaquetas queda fuera de esta práctica. Antes de ejecutar, verifica que el tubo, rotor y centrífuga admitan las condiciones aplicadas; si no, detén la práctica real y consulta al responsable.
 
-**Parámetros que el docente debe registrar antes de la sesión real:** tubo/marca y referencia: [completar]; centrífuga y rotor/adaptador: [completar]; procedimiento aplicado: [PNT local, código/versión; o protocolo OMS]; RCF y tiempo: [PNT o, si no existe, 2000–3000 × g durante al menos 15 min]; temperatura: [PNT o, si no existe, 15–24 °C]; freno y contención: [según fabricante y evaluación OMS/local]. No conviertas rpm sin la tabla del rotor. Si el equipo o el tubo no admiten estas condiciones, no centrifugues sangre real.
+**Parámetros que el docente debe registrar antes de la sesión real:** tubo/marca y referencia: ; centrífuga y rotor/adaptador: [completar]; procedimiento aplicado: [PNT local, código/versión; o protocolo OMS]; RCF y tiempo: [PNT o, si no existe, 2000–3000 × g durante al menos 15 min]; temperatura: [PNT o, si no existe, 15–24 °C]; freno y contención: [según fabricante y evaluación OMS/local]. No conviertas rpm sin la tabla del rotor. Si el equipo o el tubo no admiten estas condiciones, no centrifugues sangre real.
 
 **Material e instrumental:** muestra autorizada en tubo EDTA de aproximadamente 9 mL y 16 × 100 mm; centrífuga clínica; rotor, adaptadores y cubetas compatibles; tubo secundario con tapa; pipeta plástica de transferencia; gradilla; etiquetas con código anónimo; protección individual, absorbente y material de limpieza indicados por el centro; contenedor de residuos biosanitarios.
 
@@ -125,7 +125,7 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 |---|---|
 | Autorización de muestra real y código anónimo | Código muestra de sangre del Banco de sangre de Mérida: E001026048646 |
 | Procedimiento de centrifugación aplicado | Protocolo de la OMS: [OMS, *Use of anticoagulants in diagnostic laboratory investigations*, WHO/DIL/LAB/99.1 Rev. 2](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) |
-| Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] |
+| Evaluación de riesgos y bioseguridad | Especificadas en: [European Vaccine Initiative, *SOP Whole Blood Processing*, versión 01 (24/05/2021)](https://www.euvaccine.eu/_files/ugd/e40e76_8f643d61e49c4e8d80ef8150edfa056a.pdf) |
 | Compatibilidad tubo–rotor–centrífuga | No aplica |
 | RCF, tiempo, temperatura y freno aplicados | 2000/3000 rpm durante mínimo 15min; temperatura de 15ºC a 24ºC |
 | Protección, contención y gestión de residuos | Se utilizó parafilm para evitar derrames, EPI, papel de filtro, comprobación de la centrifugadora y los tubos, y desinfectante además de gradilla para transportar los tubos. La ruta de los residuos: papel de filtro es un residuo asimilable a urbanos, los demás (estuvieron en contacto con sangre) residuo de riesgo biológico |
@@ -153,7 +153,7 @@ Espero observar las tres fases de la sangre (el plasma, la placa leucocitaria y 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
 | Código anónimo de muestra | Evidencia | E001026048646 | Real autorizada | Gracias al código del tubo se puede identificar al juntarlos con los de otros grupos |
-| Tubo, centrífuga, rotor y adaptador | Evidencia | [Marca/modelo] | Real | El tubo encajaba perfectamente en el rotor de la centrífuga, la cual está en buen estado para su utilización |
+| Tubo, centrífuga, rotor y adaptador | Evidencia | Nahita | Real | El tubo encajaba perfectamente en el rotor de la centrífuga, la cual está en buen estado para su utilización |
 | RCF, tiempo, temperatura y freno | Dato |  g / 15 min / temperatura ambiente / 2000 rpm | [OMS, *Use of anticoagulants in diagnostic laboratory investigations*, WHO/DIL/LAB/99.1 Rev. 2](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) | Dentro el protocolo que dicta la OMS, se utilizaron los parámetros descritos |
 | Aspecto antes y después del giro | Evidencia | Antes del giro se observa sangre total, sin embargo, tras el centrifugado se observa un plasma hemolizado, una fina capa leucoplaquetaria y una fracción de eritrocitos  | Imagen real | Se puede observar en la imagen 4 |
 | Fases reconocidas y transferencia de plasma | Evidencia | Real | Plasma como sobrenadante, placa leucoplaquetaria y eritrocitos | La placa leucoplaquetaria y los eritrocitos no estaban en horizontal, por lo que la transferencia del plasma fue más complicada al tener que prestar atención a llegar a la parte más profunda sin modificar la parte más superficial | 
@@ -166,6 +166,7 @@ Tras la centrifugación se obtuvo un plasma hemolizado debido a la lisis de erit
 El esquema de las fases observadas sería el siguiente: 
 ![Esquema fases tras centrifugación.](../assets/P02/P02_00_esquema_tras_centrifugación.jpg)
 Imagen generada con inteligencia artificial.
+
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases principales del procedimiento y el resultado final. Incorpora solo imágenes cuya captura y publicación estén autorizadas. Identifica si cada evidencia es propia, de demostración, simulada o documental; no atribuyas al alumnado imágenes que no haya generado.
@@ -219,7 +220,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Texto alternativo:** Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.
 - **Pie de foto:** Plasma transferido al tubo secundario con el mismo código anónimo; la pipeta se detuvo antes de aspirar la capa leucoplaquetaria o los eritrocitos.
-- **Imagen del alumnado:** La imagen no se propia.
+- **Imagen del alumnado:** La imagen no es propia.
 
 ![Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.](../assets/P02/P02_05_trasvase_plasma.jpg)
 
@@ -244,7 +245,7 @@ Al transferir el plasma de la muestra de sangre centrifugada a un tubo de vidrio
 
 Indica si identificaste las fases y realizaste el trasvase previsto; respáldalo con registros y evidencias. Señala las desviaciones del PNT o del protocolo OMS aplicado, la calidad de la separación y por qué el resultado de aula no certifica un componente transfusional.
 
-[Escribe aquí tu conclusión.]
+Como se observan en las imágenes 4 y 5, se observaron las 3 fases de la sangre separada tras la centrifugación además de realizar al transvase previsto como bien se puede ver en la imagen aunque sea de una compañera en mi caso lo realicé de la misma manera.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
