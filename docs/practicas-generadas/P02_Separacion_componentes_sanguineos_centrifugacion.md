@@ -295,4 +295,4 @@ Las técnicas hematológicas que requieren separar el plasma de las células san
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | El papel de filtro es asimilables a urbanos, los demás materiales que hayan estado en contacto con la sangre se consideran residuos con riesgo biológico |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Pendiente de revisión |
