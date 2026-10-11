@@ -1,4 +1,4 @@
----
+   ---
 title: "P02 — Separación de componentes sanguíneos por centrifugación"
 practice_id: "P02"
 unit: "UD7"
@@ -290,7 +290,7 @@ Las técnicas hematológicas que requieren separar el plasma de las células san
 | Agrupamiento | Individual |
 | Modalidad y origen de evidencia | Real autorizada |
 | Materiales, equipo o fuente usados | Centrifugadora, sangre del Banco de sangre del SES, tubo de vidrio, papel de filtro, guantes, bata, pipeta Pasteur, parafilm, tijeras, rotulador permanente, gradilla |
-| Controles | [Resume o enlaza al apartado 9.1] |
+| Controles | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#91-comprobaci%C3%B3n-de-calidad) |
 | Resultado | [Resume o enlaza al apartado 9.3] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
