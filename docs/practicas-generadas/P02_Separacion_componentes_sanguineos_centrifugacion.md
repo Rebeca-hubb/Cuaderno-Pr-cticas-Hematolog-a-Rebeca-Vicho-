@@ -1,4 +1,4 @@
-   ---
+---
 title: "P02 — Separación de componentes sanguíneos por centrifugación"
 practice_id: "P02"
 unit: "UD7"
