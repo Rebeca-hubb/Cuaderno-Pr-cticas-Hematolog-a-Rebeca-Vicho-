@@ -126,42 +126,45 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 | Autorización de muestra real y código anónimo | Código muestra de sangre del Banco de sangre de Mérida: E001026048646 |
 | Procedimiento de centrifugación aplicado | Protocolo de la OMS: [OMS, *Use of anticoagulants in diagnostic laboratory investigations*, WHO/DIL/LAB/99.1 Rev. 2](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) |
 | Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] |
-| Compatibilidad tubo–rotor–centrífuga | [Marca/referencia del tubo, modelo, rotor y adaptador] |
+| Compatibilidad tubo–rotor–centrífuga | No aplica |
 | RCF, tiempo, temperatura y freno aplicados | 2000/3000 rpm durante mínimo 15min; temperatura de 15ºC a 24ºC |
-| Protección, contención y gestión de residuos | [Completa o indica alternativa] |
+| Protección, contención y gestión de residuos | Se utilizó parafilm para evitar derrames, EPI, papel de filtro, comprobación de la centrifugadora y los tubos, y desinfectante además de gradilla para transportar los tubos. La ruta de los residuos: papel de filtro es un residuo asimilable a urbanos, los demás (estuvieron en contacto con sangre) residuo de riesgo biológico |
 | Condición de los datos (real/simulada/documental) | Real |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-Espero ................................
+Espero observar las tres fases de la sangre (el plasma, la placa leucocitaria y los eritrocitos) además de saber cómo separar el plasma con una pipeta Pasteur de forma correcta.
+
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Comprobación de calidad
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Autorización, código anónimo y procedencia docente | [Completa] | [Sí / No / Parcial] | [Completa sin datos identificativos] |
-| Integridad del tubo y compatibilidad con rotor/adaptador | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Transferencia, residuos y descontaminación según procedimiento y evaluación | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Autorización, código anónimo y procedencia docente | La sangre tenía procedencia conocida y autorizada, además de que cada tubo estaba identificado con un código anónimo, como se evidencia en el apartado 7  | Sí | La procedencia de la sangre es del banco de sangre de Mérida y cada grupo obtuvo un tubo propio con un código identificativo |
+| Integridad del tubo y compatibilidad con rotor/adaptador | Observar que el tubo está en perfecto estado, así como el parafilm que lo tapa | Sí | No se observaron roturas en el tubo, el rotor era el adecuado para el tipo de tubo y el parafilm estaba bien colocado, sin dejar que se escapara sangre |
+| Parámetros transcritos del PNT o protocolo OMS y equilibrado | Se programó la centrifugadora 15 min a 2000 rpm, tal como indica el protocolo OMS y se observó que la centrifugadora estaba en un lugar apto para su uso | Sí | Tras la centrifugación se observó que el programa elegido fue el correcto, ya que separó las fracciones de la sangre y la centrifugadora también funcionó de forma correcta, sin incidencias (ruidos inusuales, vibraciones) |
+| Transferencia, residuos y descontaminación según procedimiento y evaluación | La transferencia se realizó con una pipeta Pasteur a un tubo de vidrio limpio. A excepción del papel de filtro, todo el material se considera residuos de riesgo biológico  | Parcial | Los tubos de sangre y plasma se conservaron bien tapados en la nevera del laboratorio |
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | [Completa] | [Sin datos del donante] | [Real autorizada] | [Completa] |
-| Tubo, centrífuga, rotor y adaptador | [Completa] | [Marca/modelo] | [Real / alternativa] | [Completa] |
-| RCF, tiempo, temperatura y freno | [Completa] | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
-| Aspecto antes y después del giro | [Completa] | [Descripción visual] | [Real / imagen / simulación] | [Completa] |
-| Fases reconocidas y transferencia de plasma | [Completa] | [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
+| Código anónimo de muestra | Evidencia | E001026048646 | Real autorizada | Gracias al código del tubo se puede identificar al juntarlos con los de otros grupos |
+| Tubo, centrífuga, rotor y adaptador | Evidencia | [Marca/modelo] | Real | El tubo encajaba perfectamente en el rotor de la centrífuga, la cual está en buen estado para su utilización |
+| RCF, tiempo, temperatura y freno | Dato |  g / 15 min / temperatura ambiente / 2000 rpm | [OMS, *Use of anticoagulants in diagnostic laboratory investigations*, WHO/DIL/LAB/99.1 Rev. 2](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) | Dentro el protocolo que dicta la OMS, se utilizaron los parámetros descritos |
+| Aspecto antes y después del giro | Evidencia | Antes del giro se observa sangre total, sin embargo, tras el centrifugado se observa un plasma hemolizado, una fina capa leucoplaquetaria y una fracción de eritrocitos  | Imagen real | Se puede observar en la imagen 4 |
+| Fases reconocidas y transferencia de plasma | Evidencia | Real | Plasma como sobrenadante, placa leucoplaquetaria y eritrocitos | La placa leucoplaquetaria y los eritrocitos no estaban en horizontal, por lo que la transferencia del plasma fue más complicada al tener que prestar atención a llegar a la parte más profunda sin modificar la parte más superficial | 
 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental. Incluye un esquema rotulado de las fases observadas e indica si la capa leucoplaquetaria se distinguió claramente.
 
-[Escribe aquí el resultado principal.]
+Tras la centrifugación se obtuvo un plasma hemolizado debido a la lisis de eritrocitos, aunque muy fina, se observó la placa leucoplaquetaria y finalmente, los eritrocitos en la parte inferior del tubo. Se puede observar en la imagen 4 de esta práctica.
+El esquema de las fases observadas sería el siguiente: 
+![Esquema fases tras centrifugación.](../assets/P02/P02_00_esquema_tras_centrifugación.jpg)
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
