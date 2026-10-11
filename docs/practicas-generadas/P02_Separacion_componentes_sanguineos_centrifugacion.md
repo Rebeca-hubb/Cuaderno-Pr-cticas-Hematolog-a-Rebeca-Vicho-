@@ -246,6 +246,8 @@ Al transferir el plasma de la muestra de sangre centrifugada a un tubo de vidrio
 Indica si identificaste las fases y realizaste el trasvase previsto; respáldalo con registros y evidencias. Señala las desviaciones del PNT o del protocolo OMS aplicado, la calidad de la separación y por qué el resultado de aula no certifica un componente transfusional.
 
 Como se observan en las imágenes 4 y 5, se observaron las 3 fases de la sangre separada tras la centrifugación además de realizar al transvase previsto como bien se puede ver en la imagen aunque sea de una compañera en mi caso lo realicé de la misma manera.
+Al centrifugar se produjo hemólisis de eritrocitos en el plasma, obteniendo un plasma hemolizado y dificultando el separado del plasma, por lo que este no tuvo mucha calidad. Aunque se consiguió no llegar a la placa leucoplaquetaria no se realizó el transvase completo del plasma. 
+El resultado de aula no certifica un componente transfusional al no garantizar la esterilidad del proceso, no comprobar la calidad de la muestra y porque falten controles de seguridad transfusional.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -253,33 +255,44 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso del manejo de la muestra o de la centrifugación exigió más cuidado y cómo comprobaste que se hizo correctamente? ¿Qué medidas de bioseguridad específicas aplicaste durante el destaponado de los tubos y el trasvase de líquidos?
 
-   [Respuesta del alumnado]
+   Lo más complicado fue el transvase del plasma y pude comprobar que aunque no fue el mejor transvase tampoco fue incorrecto porque la placa leucoplaquetaria tras el transvase se podía seguir observando. 
+   Durante la retirada del parafilm que tapaba los tubos de sangre comprobé que no se derramara nada y hay que tener cuidado en quitarlo sin agitar o girar el tubo recién centrifugado para que no se mezclen las fases de la sangre. 
+   En el transvase de líquidos la medida más importante que seguí fue la forma de introducir la pipeta en el tubo con el plasma para no coger otras fases.
 
 **2. Interpretación:** ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?
 
-   [Respuesta del alumnado]
+   Se han distinguido el plasma en la parte superior del tubo (contiene agua, proteínas, sales y otras sustancias), la placa leucoplaquetaria en el medio (son los leucocitos y plaquetas) y los eritrocitos en la parte inferior del tubo (se acumulan todos los glóbulos rojos, representa el hematocrito). 
+   El plasma presentes tonos rojizos por hemólisis, en plasma normal debería aparecer de un color claro como amarillo mantequilla.
 
 **3. Conclusiones:** Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.
 
-   [Respuesta del alumnado]
+   Si fuera inusualmente gruesa esa capa intermedia de leucocitos y plaquetas significaría que hay existencia de infección, ya que estas células son las encargadas de la defensa y protección del organismo.
+   Si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante tras la centrifugación se habría obtenido en la parte superior el suero y en la parte inferior el coágulo compuesto de glóbulos rojos y otros elementos de la sangre. Esto ocurre porque el suero carece de fibrinógeno y factores de coagulación, a diferencia del plasma, que los contiene.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica o preanalítica requiere separar plasma de células? Explica y justifica tu respuesta.
+Las técnicas hematológicas que requieren separar el plasma de las células sanguíneas son:
+- Coagulación: tiempo de protrombina (TP), tiempo de tromboplastina parcial activada (TTPa) y determinación de fibrinógeno.
 
-   [Respuesta del alumnado]
+- Bioquímica clínica: determinación de distintos analitos en plasma.
+
+- Pruebas de biología molecular: determinados protocolos requieren plasma separado de las células.
+
+- Estudios celulares y moleculares específicos: pueden utilizarse técnicas de separación por gradiente de densidad.
+
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 06/10/2026 |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | Centrifugadora, sangre del Banco de sangre del SES, tubo de vidrio, papel de filtro, guantes, bata, pipeta Pasteur, parafilm, tijeras, rotulador permanente, gradilla |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 9.3] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Ruta de residuos | El papel de filtro es asimilables a urbanos, los demás materiales que hayan estado en contacto con la sangre se consideran residuos con riesgo biológico |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
