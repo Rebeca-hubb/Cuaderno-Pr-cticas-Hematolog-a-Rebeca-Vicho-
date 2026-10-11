@@ -165,7 +165,7 @@ Resume el resultado y especifica qué procede de observación real, demostració
 Tras la centrifugación se obtuvo un plasma hemolizado debido a la lisis de eritrocitos, aunque muy fina, se observó la placa leucoplaquetaria y finalmente, los eritrocitos en la parte inferior del tubo. Se puede observar en la imagen 4 de esta práctica.
 El esquema de las fases observadas sería el siguiente: 
 ![Esquema fases tras centrifugación.](../assets/P02/P02_00_esquema_tras_centrifugación.jpg)
-
+Imagen generada con inteligencia artificial.
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases principales del procedimiento y el resultado final. Incorpora solo imágenes cuya captura y publicación estén autorizadas. Identifica si cada evidencia es propia, de demostración, simulada o documental; no atribuyas al alumnado imágenes que no haya generado.
@@ -217,10 +217,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 5 — Trasvase docente del plasma
 
-- **Archivo previsto:** `../assets/P02/P02_05_trasvase_plasma.jpg`
 - **Texto alternativo:** Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.
 - **Pie de foto:** Plasma transferido al tubo secundario con el mismo código anónimo; la pipeta se detuvo antes de aspirar la capa leucoplaquetaria o los eritrocitos.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** La imagen no se propia.
 
 ![Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.](../assets/P02/P02_05_trasvase_plasma.jpg)
 
@@ -232,13 +231,14 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detecto ninguna incidencia, error o duda | - | - | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Explica qué capas observaste en la muestra real con EDTA y cómo la centrifugación las separó. Relaciona la transferencia con la preservación de la interfaz celular, y distingue plasma de componentes transfusionales preparados mediante procesos validados. Separa observación e inferencia; no atribuyas esterilidad, ausencia de plaquetas ni utilidad clínica a la muestra.
 
-[Escribe aquí tu interpretación técnica.]
+Debido a la fuerza centrífuga en que se basa la centrifugadora, tras el tiempo, volumen, giro y temperatura adecuados la sangre se separa en 3 capas (plasma, placa leucoplaquetaria y eritrocitos), que que el principio de la fuerza centrífuga es en que separa por tamaño y densidad, quedando las células más densas en la parte inferior del tubo y las menos densas en la parte superior. 
+Al transferir el plasma de la muestra de sangre centrifugada a un tubo de vidrio con una pipeta Pasteur hay que tener especial cuidado en no llegar hasta la placa leucoplaquetaria y también ir despacio sin mover innecesariamente el tubo para preservar dicha capa. Es complicado cuando no se ha hecho con anterioridad, teniendo que prestar mayor atención. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
