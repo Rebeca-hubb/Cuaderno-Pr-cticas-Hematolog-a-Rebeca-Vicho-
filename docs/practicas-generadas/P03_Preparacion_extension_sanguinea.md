@@ -108,13 +108,13 @@ Consulta de las referencias enlazadas: **12/10/2026**. No se ha identificado un 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada — excedente EDTA / real autorizada — sangre capilar propia / demostración / simulada / documental; describe]
-- **Origen y código docente de la muestra:** [Laboratorio/banco de sangre o propia; código no identificativo, sin datos clínicos]
+- **Nombre y apellidos:** Rebeca Vicho Píriz
+- **Fecha real de realización:** 20/10/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Preparación de una extensión sanguínea
+- **Modalidad realmente realizada:** Real autorizada — sangre capilar propia; punción del dedo corazón con lanzeta
+- **Origen y código docente de la muestra:** Propia
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -124,13 +124,16 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera microscopio u otros equipos realmente autorizados; si no usas ninguno, «No aplica»] |
-| Reactivos/materiales | [Portaobjetos, extensor, material de transferencia autorizado, muestra aprobada, guantes, antiséptico si procede y material de limpieza] |
+| Instrumental | No aplica |
+| Equipos | No aplica |
+| Reactivos/materiales | Portaobjetos, extensor, capilar de microhematocrito heparinizado , sangre capilar propia, guantes, alcohol, papel absorbente, lanceta, contenedor de punzantes, papel de filtro  |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Lanceta | Punzocortantes |
+| Guantes | Urbanos o asimilables a los urbanos |
+| Papel de filtro | Urbanos o asimilables a los urbanos |
+| Capilar de microhematocrito heparinizado | Biológicos o infecciosos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,8 +143,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | No aplica |
 | Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
