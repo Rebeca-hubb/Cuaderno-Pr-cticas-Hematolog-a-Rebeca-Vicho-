@@ -258,6 +258,6 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 | Controles | Identificar el portaobjetos donde se realiza la extensión y confirmar origen y anticoagulante del capilar heparinizado.|
 | Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | Apartado 12 |
-| Incidencias y acciones | Apartado 11 |
+| Incidencias y acciones | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Lanceta: punzocortantes; Guantes: Urbanos o asimilables a los urbanos; Papel de filtro: Urbanos o asimilables a los urbanos; Capilar de microhematocrito heparinizado: Biológicos o infecciosos |
 | Estado de entrega | Pendiente de revisión |
