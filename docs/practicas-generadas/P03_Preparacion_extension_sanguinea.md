@@ -211,13 +211,19 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 Compara tus extensiones y justifica cuál presenta mejor calidad técnica y qué defectos observas. Relaciona la valoración con el origen de la sangre, la técnica y las evidencias. No formules diagnóstico ni afirmes validez clínica.
 
-[Escribe aquí tu interpretación técnica.]
+La que mejor calidad presenta es la incluida en la imagen 5, sin embargo no está correcta, ya que presenta demasiado grosor y es muy corta. Esto se puede deber a la inexperiencia con la que cuento para realizar extensiones sanguíneas, cosas que con el tiempo irá mejorando y, con ello, la calidad de las extensiones sanguíneas.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+Teniendo en cuenta que el objetivo de la práctica se basa en poder:
+- Explicar el fundamento de la actividad
+- Seguir el flujo de trabajo permitido para la modalidad asignada
+- Registrar observaciones y evidencias con trazabilidad
+- Distinguir datos observados, simulados e inferencias
+- Comunicar una conclusión proporcionada a la evidencia
+Puedo decir que sí he alcanzado el objetivo, ya que todo lo mencionado lo he conseguido, desde seguir el flujo de trabajo permitido y realizar el procedimiento necesario y estricto hasta registrar cada paso y evidenciar todo mediante tablas o imágenes presentes en el informe.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -225,33 +231,33 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 
 **1. Procedimiento:** ¿Qué decisiones sobre la técnica realizada (localización de la gota, volumen de la gota, inclinación del portaobjetos extensor, apoyo y fuerza del portaobjetos extensor, velocidad del movimiento extensor) influyeron más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
+   Lo que más influyó fue la fuerza del portaobjetos extensor, ya que después de varios fallos, al realizar el siguiente con menos fuerza obtuve un mejor resultado.
 
 **2. Interpretación:** ¿Por qué es importante realizar una extensión correcta?
 
-   [Respuesta del alumnado]
+   Para poder observar posteriormente las distintas células y elementos sanguíneos al microscopio.
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-   [Respuesta del alumnado]
+   La zona más importante es la zona central, ya que es donde mejor se pueden observar las células sanguíneas al tener una densidad adecuada para hacerlo.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
-   [Respuesta del alumnado]
+   Mejoraría la velocidad de la extensión, la fuerza con la que aplico el extensor y el ángulo del extensor.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 20/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Real autorizada con sangre capilar propia |
+| Materiales, equipo o fuente usados | Portaobjetos, extensor, capilar de microhematocrito heparinizado , sangre capilar propia, guantes, alcohol, papel absorbente, lanceta, contenedor de punzantes, papel de filtro |
+| Controles | Identificar el portaobjetos donde se realiza la extensión y confirmar origen y anticoagulante del capilar heparinizado.|
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos | Lanceta: punzocortantes; Guantes: Urbanos o asimilables a los urbanos; Papel de filtro: Urbanos o asimilables a los urbanos; Capilar de microhematocrito heparinizado: Biológicos o infecciosos |
+| Estado de entrega | Pendiente de revisión |
