@@ -145,7 +145,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 |---|---|
 | Cálculos (si procede) | No aplica |
 | Configuración de equipos (si procede) | No aplica |
-| Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
+| Características del producto o resultado final | Se han realizado 6 extensiones, solo 2 de ellas siendo válidas, ya que contenían estrías, eran muy cortas, la gota de sangre fue insuficiente o eran demasiado gruesas |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
