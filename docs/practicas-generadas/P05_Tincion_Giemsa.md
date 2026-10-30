@@ -122,15 +122,15 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada sobre el frotis de P03 / demostración / simulada / documental; describe]
-- **Origen de la sangre:** [Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura/SES / sangre capilar propia recogida en P03]
-- **Anticoagulante:** [EDTA / heparina / No consta]
-- **Código no identificativo del frotis P03:** [Completa]
+- **Nombre y apellidos:** Rebeca Vicho Píriz
+- **Fecha real de realización:** 30/10/2026
+- **Grupo:** 2ºLCB-Grupo 3
+- **Pareja de trabajo, si procede:** Ariadna Seguro y Rebeca Vicho.
+- **Rol o tarea principal:** Aplicación de reactivo Giemsa y preparación de Giemsa.
+- **Modalidad realmente realizada:** Real autorizada sobre el frotis nuevo.
+- **Origen de la sangre:** Sangre capilar propia recogida en P05 
+- **Anticoagulante:** No consta
+- **Código no identificativo del frotis P03:** Preparado el día 29 de octubre de 2026, autora: Rebeca Vicho, práctica 05.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
