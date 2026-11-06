@@ -101,8 +101,8 @@ El frotis sanguíneo debe proceder de la [preparación P03](P03_Preparacion_exte
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Rebeca Vicho Píriz
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** 2º LCB
+- **Fecha real de realización:** 20/10/2026
+- **Grupo:** 2º LCB. Grupo 3
 - **Pareja de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal:** Realizar la tinción de panóptico rápido en una extensión sanguínea.
 - **Modalidad realmente realizada:** Real autorizada; se realizó la tinción de forma real con los reactivos necesarios sobre una extensión sanguínea.
@@ -262,13 +262,13 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | Buen procedimiento de la práctica | No aplica | No, ya que no hubo ninguna incidencia |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la secuencia funcional de fijación/tinción y evaluar una preparación por contraste, precipitados, artefactos y zona de lectura. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+.......................
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
