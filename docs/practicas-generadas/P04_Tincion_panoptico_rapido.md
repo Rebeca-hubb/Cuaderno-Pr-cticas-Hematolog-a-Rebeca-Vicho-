@@ -166,7 +166,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 ### Imagen 3 — Inmersión en un colorante
 
 - **Texto alternativo:** Portaobjetos con el frotis sumergido en una de las soluciones panópticas.
-- **Pie de foto:** [Indica en cuál de las tres soluciones se realiza la inmersión y el origen de la imagen.]
+- **Pie de foto:** Imagen propia. Se observa la inmersión de la extensión sanguínea en el azul de metileno.
 
 ![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/P04_03_inmersion_colorante.jpg)
 
@@ -175,7 +175,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 ### Imagen 4 — Extensión final teñida
 
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción panóptico rápido y el secado.
-- **Pie de foto:** [Describe el aspecto general y la modalidad/origen de la imagen, sin atribuir hallazgos no observados.]
+- **Pie de foto:** Imagen propia. Se observa la extensión ya teñida y seca, dándole un color violeta.
 
 ![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/P04_04_extension_tenida.jpg)
 
