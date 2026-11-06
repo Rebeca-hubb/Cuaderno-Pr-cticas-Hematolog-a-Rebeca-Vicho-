@@ -122,15 +122,15 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** Rebeca Vicho Píriz
-- **Fecha real de realización:** 30/10/2026
-- **Grupo:** 2ºLCB-Grupo 3
-- **Pareja de trabajo, si procede:** Ariadna Seguro y Rebeca Vicho.
-- **Rol o tarea principal:** Aplicación de reactivo Giemsa y preparación de Giemsa.
-- **Modalidad realmente realizada:** Real autorizada sobre el frotis nuevo.
-- **Origen de la sangre:** Sangre capilar propia recogida en P05 
-- **Anticoagulante:** No consta
-- **Código no identificativo del frotis P03:** Preparado el día 29 de octubre de 2026, autora: Rebeca Vicho, práctica 05.
+- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Fecha real de realización:** [dd/mm/aaaa]
+- **Grupo:** [Indica tu grupo]
+- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
+- **Rol o tarea principal:** [Describe tu participación]
+- **Modalidad realmente realizada:** [Real autorizada sobre el frotis de P03 / demostración / simulada / documental; describe]
+- **Origen de la sangre:** [Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura/SES / sangre capilar propia recogida en P03]
+- **Anticoagulante:** [EDTA / heparina / No consta]
+- **Código no identificativo del frotis P03:** [Completa]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -264,4 +264,50 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados 
+Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
+
+[Escribe aquí tu interpretación técnica.]
+
+## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
+
+¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
+
+[Escribe aquí tu conclusión.]
+
+## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
+
+Responde individualmente y relaciona cada respuesta con datos, observaciones o imágenes de esta ficha.
+
+**1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
+
+   [Respuesta del alumnado]
+
+**2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
+
+   [Respuesta del alumnado]
+
+**3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
+
+   [Respuesta del alumnado]
+
+**4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
+
+   [Respuesta del alumnado]
+
+## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
+
+| Campo | Registro del alumnado |
+|---|---|
+| Identificador de práctica | `P05` |
+| Fecha | [dd/mm/aaaa] |
+| UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
+| Agrupamiento | [Individual / pareja; especifica] |
+| Modalidad y origen de evidencia | [Completa] |
+| Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
+| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Resultado | [Resume o enlaza al apartado 9.1] |
+| Interpretación | [Resume o enlaza al apartado 12] |
+| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Ruta de residuos | [Completa o «No aplica»] |
+| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |os 
