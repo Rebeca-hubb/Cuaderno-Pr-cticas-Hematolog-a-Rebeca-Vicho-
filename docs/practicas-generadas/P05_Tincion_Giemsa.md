@@ -171,7 +171,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 1 — Materiales y equipos
 
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
-- **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
+- **Pie de foto:** En esta imagen (compartida con la pareja) se observa
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 
