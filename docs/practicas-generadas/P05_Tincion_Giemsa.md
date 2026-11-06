@@ -170,10 +170,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 1 — Materiales y equipos
 
-- **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
 - **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 
@@ -181,10 +179,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 2 — Extensión sanguínea previa a la tinción
 
-- **Archivo previsto:** `../assets/P05/P05_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
 - **Pie de foto:** [Indica el código no identificativo del frotis, su procedencia y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/P05/P05_02_extension_previa.jpg)
 
@@ -192,10 +188,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 3 — Preparación extemporánea de la solución de Giemsa
 
-- **Archivo previsto:** `../assets/P05/P05_03_preparacion_Giemsa.jpg`
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
 - **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se preparó la solución.]
 
 ![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
 
@@ -203,10 +197,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 4 — Fijación de la extensión
 
-- **Archivo previsto:** `../assets/P05/P05_04_fijacion_metanol.jpg`
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
 - **Pie de foto:** [Indica si la imagen documenta una ejecución real, una demostración o material docente autorizado.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
 
 ![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
 
@@ -214,10 +206,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 5 — Aplicación de la solución de Giemsa
 
-- **Archivo previsto:** `../assets/P05/P05_05_aplicacion_Giemsa.jpg`
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
 - **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
 
 ![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
 
@@ -225,10 +215,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 6 — Extensión teñida y seca
 
-- **Archivo previsto:** `../assets/P05/P05_06_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
 - **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se obtuvo esta preparación.]
 
 ![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
 
@@ -236,10 +224,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 7 — Eritrocito y plaquetas
 
-- **Archivo previsto:** `../assets/P05/P05_07_eritrocito_plaquetas.jpg`
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
 - **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
 
 ![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
 
@@ -247,10 +233,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 8 — Leucocitos observados
 
-- **Archivo previsto:** `../assets/P05/P05_08_leucocitos.jpg`
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
 
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
 
