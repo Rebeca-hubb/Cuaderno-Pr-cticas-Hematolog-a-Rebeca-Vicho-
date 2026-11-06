@@ -85,7 +85,7 @@ Los valores de preparación y tinción indicados a continuación solo se aplican
 #### Preparación extemporánea de la solución de Giemsa
 
 3. Confirma, a través de las instrucciones del fabricante, la dilución extemporánea con agua destilada o tampón pH 7,2.
-4. Con esos parámetros validados por el fabricante, añade 2 mL del diluyente indicado a un tubo y agrega 0,2 mL de Giemsa. Confirma la proporción y el volumen final antes de usarla.
+4. Con esos parámetros validados por el fabricante, añade 1,8 mL del diluyente indicado a un tubo y agrega 0,2 mL de Giemsa. Confirma la proporción y el volumen final antes de usarla.
 
 Utiliza los recursos descritos en el apartado 4. El material de obtención capilar pertenece a P03 y solo se emplea si se realiza allí esa ruta autorizada.
 
@@ -171,7 +171,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 1 — Materiales y equipos
 
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
-- **Pie de foto:** En esta imagen (compartida con la pareja) se observa
+- **Pie de foto:** En esta imagen (compartida con la pareja) se observa el material del que se dispone para realizar la práctica, incluyendo el agua destinada y el reactivo Giemsa y como fijador el metanol. Además se visualizan los portaobjetos para la realización de las extensiones sanguíneas.
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 
@@ -180,8 +180,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 2 — Extensión sanguínea previa a la tinción
 
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su procedencia y si la imagen es propia o docente.]
-
+- **Pie de foto:** Imagen compartida con la pareja; extensión realizada con sangre capilar propia, realizada el 30/10/26.
 ![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/P05/P05_02_extension_previa.jpg)
 
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
@@ -189,7 +188,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 3 — Preparación extemporánea de la solución de Giemsa
 
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
-- **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
+- **Pie de foto:** Imagen compartida con la pareja; se realizó la preparación de la solución de Giemsa con 1,8ml de agua destilada y 0,2 ml de Giemsa.
 
 ![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
 
@@ -198,7 +197,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 4 — Fijación de la extensión
 
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
-- **Pie de foto:** [Indica si la imagen documenta una ejecución real, una demostración o material docente autorizado.]
+- **Pie de foto:** Ejecución real
 
 ![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
 
@@ -207,7 +206,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 5 — Aplicación de la solución de Giemsa
 
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
-- **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
+- **Pie de foto:** Se observa el depósito de la solución de Giemsa sobre las extensiones sanguíneas tras aplicar y dejar secar el metanol. La solución debe cubrir toda la extensión.
 
 ![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
 
@@ -216,7 +215,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ### Imagen 6 — Extensión teñida y seca
 
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
-- **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
+- **Pie de foto:** Se observa la extensión teñida con Giemsa ya preparada y seca, visualizándose una capa fina de color violáceo.
 
 ![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
 
