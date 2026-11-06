@@ -243,13 +243,13 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | - | No fue necesario aplicar ninguna medida | No, ya que no hubo nigún contratiempo |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-[Escribe aquí tu interpretación técnica.]
+...................................
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
