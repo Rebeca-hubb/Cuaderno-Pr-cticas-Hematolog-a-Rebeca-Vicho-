@@ -185,7 +185,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_05_eritrocito.jpg`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_05_eritrocito.jpg)
@@ -194,10 +194,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 ### Imagen 6 — Imagen microscópica de neutrófilo
 
-- **Archivo previsto:** `../assets/P04/P04_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
 ![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_06_neutrofilo.jpg)
 
@@ -205,10 +203,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 ### Imagen 7 — Imagen microscópica de basófilo
 
-- **Archivo previsto:** `../assets/P04/P04_07_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
 ![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_07_basofilo.jpg)
 
@@ -216,10 +212,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 ### Imagen 8 — Imagen microscópica de eosinófilo
 
-- **Archivo previsto:** `../assets/P04/P04_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
 ![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_08_eosinofilo.jpg)
 
@@ -227,10 +221,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 ### Imagen 9 — Imagen microscópica de monocito
 
-- **Archivo previsto:** `../assets/P04/P04_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
 ![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_09_monocito.jpg)
 
@@ -238,10 +230,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 ### Imagen 10 — Imagen microscópica de linfocito
 
-- **Archivo previsto:** `../assets/P04/P04_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
 ![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_10_linfocito.jpg)
 
@@ -249,10 +239,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 ### Imagen 11 — Imagen microscópica de plaqueta
 
-- **Archivo previsto:** `../assets/P04/P04_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
 ![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_11_plaqueta.jpg)
 
