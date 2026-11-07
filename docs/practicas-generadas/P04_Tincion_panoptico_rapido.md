@@ -139,7 +139,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 |---|---|
 | Cálculos (si procede) | No aplica |
 | Configuración de equipos (si procede) | microscopio al 10x y 40x. Se debe regular el contraste para observar bien las células sanguíneas, también enfocar correctamente y observar la preparación en la zona central de la extensión |
-| Características del producto o resultado final | Se leyó en la zona central de la extensión, se obtuvo buen contraste, con un fondo claro gracias a la regulación de la intensidad de la fuente de luz, no se detectaron precipitados ni artefactos y conservación celular fue correcta; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
+| Características del producto o resultado final | Se leyó en la zona central de la extensión, se obtuvo buen contraste, con un fondo claro gracias a la regulación de la intensidad de la fuente de luz, no se detectaron precipitados ni artefactos y conservación celular fue correcta; [código P03](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#p03--preparaci%C3%B3n-de-extensi%C3%B3n-sangu%C3%ADnea), extensión obtenidas de sangre capilar propia recogida en un capilar con EDTA, práctica real autorizada |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
