@@ -139,7 +139,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 |---|---|
 | Cálculos (si procede) | No aplica |
 | Configuración de equipos (si procede) | microscopio al 10x y 40x. Se debe regular el contraste para observar bien las células sanguíneas, también enfocar correctamente y observar la preparación en la zona central de la extensión |
-| Características del producto o resultado final | [Describe zona de lectura, contraste, fondo, precipitados, artefactos y conservación celular; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
+| Características del producto o resultado final | Se leyó en la zona central de la extensión, se obtuvo buen contraste, con un fondo claro gracias a la regulación de la intensidad de la fuente de luz, no se detectaron precipitados ni artefactos y conservación celular fue correcta; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
