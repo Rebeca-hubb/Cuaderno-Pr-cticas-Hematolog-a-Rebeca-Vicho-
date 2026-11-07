@@ -233,7 +233,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con panóptico rápido.
 - **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
 
-![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_10_linfocito.jpg)
+![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/IMG-20261106-WA0033.jpg)
 
 *Figura 10. Linfocito en la extensión observada; identifica el origen de la microfotografía.*
 
