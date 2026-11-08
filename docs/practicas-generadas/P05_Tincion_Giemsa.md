@@ -286,7 +286,7 @@ Esta técnica es la elegida para detectar parásitos en sangre periférica debid
 | Origen de sangre y anticoagulante | Sangre capilar propia de P05 |
 | Materiales, equipo o fuente usados | Portaobjetos, cristalizador, puente, gradilla, pipeta Pasteur, temporizador, micropipeta, colorante giemsa, metanol, agua destilada, guantes, bata, papel de filtro, papel de cocina, alcohol, lanceta y capilar |
 | Controles | Código no identificativo, origen y anticoagulante del frotis registrados, fabricante, producto y lote identificados de los reactivos, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas y las incidencias, resultados no válidos y limitaciones se conservan en el registro |
-| Resultado | Apartado 9.1 |
+| Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | Apartado 12 |
 | Incidencias y acciones | Apartado 11 |
 | Ruta de residuos | Papel de filtro y pipeta Pasteur desechables no contaminadas: Urbanos o asimilables a urbanos; Portaobjetos utilizado: Punzocortantes; Capilar sanguíneo utilizado para recoger la muestra: Punzocortantes |
