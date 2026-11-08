@@ -288,6 +288,6 @@ Esta técnica es la elegida para detectar parásitos en sangre periférica debid
 | Controles | Código no identificativo, origen y anticoagulante del frotis registrados, fabricante, producto y lote identificados de los reactivos, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas y las incidencias, resultados no válidos y limitaciones se conservan en el registro |
 | Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | Apartado 12 |
-| Incidencias y acciones | Apartado 11 |
+| Incidencias y acciones | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Papel de filtro y pipeta Pasteur desechables no contaminadas: Urbanos o asimilables a urbanos; Portaobjetos utilizado: Punzocortantes; Capilar sanguíneo utilizado para recoger la muestra: Punzocortantes |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
