@@ -169,73 +169,68 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indica para cada una si es propia, de demostración, simulada o documental. Las microfotografías deben proceder de la extensión observada o de material docente autorizado; escribe «No aplica» si no se dispone de esa evidencia. No fotografíes etiquetas ni datos personales/clínicos. No atribuyas imágenes ajenas al alumnado ni formules diagnósticos. Añade aumento o escala solo si se conocen.
 
 ### Imagen 1 — Materiales y equipos
-
+![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
 - **Pie de foto:** En esta imagen (compartida con la pareja) se observa el material del que se dispone para realizar la práctica, incluyendo el agua destinada y el reactivo Giemsa y como fijador el metanol. Además se visualizan los portaobjetos para la realización de las extensiones sanguíneas.
-
-![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 
 *Figura 1. Materiales y equipos previstos; indica cuáles se utilizaron realmente.*
 
 ### Imagen 2 — Extensión sanguínea previa a la tinción
-
+![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/P05/P05_02_extension_previa.jpg)
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
 - **Pie de foto:** Imagen compartida con la pareja; extensión realizada con sangre capilar propia, realizada el 30/10/26.
-![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/P05/P05_02_extension_previa.jpg)
 
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
 
 ### Imagen 3 — Preparación extemporánea de la solución de Giemsa
+![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
 
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
 - **Pie de foto:** Imagen compartida con la pareja; se realizó la preparación de la solución de Giemsa con 1,8ml de agua destilada y 0,2 ml de Giemsa.
 
-![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
-
 *Figura 3. Preparación extemporánea de Giemsa; indica si se realizó con parámetros autorizados.*
 
 ### Imagen 4 — Fijación de la extensión
+![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
 
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
 - **Pie de foto:** Ejecución real
 
-![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
-
 *Figura 4. Fijación de la extensión; indica la modalidad y la procedencia de la imagen.*
 
 ### Imagen 5 — Aplicación de la solución de Giemsa
+![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
 
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
 - **Pie de foto:** Se observa el depósito de la solución de Giemsa sobre las extensiones sanguíneas tras aplicar y dejar secar el metanol. La solución debe cubrir toda la extensión.
 
-![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
 
 *Figura 5. Aplicación de Giemsa; indica la modalidad y la procedencia de la imagen.*
 
 ### Imagen 6 — Extensión teñida y seca
+![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
 
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
 - **Pie de foto:** Se observa la extensión teñida con Giemsa ya preparada y seca, visualizándose una capa fina de color violáceo.
 
-![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
 
 *Figura 6. Aspecto general de la extensión teñida y seca; identifica su origen y modalidad.*
 
 ### Imagen 7 — Eritrocito y plaquetas
+![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
 
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
 - **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
 
-![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
 
 *Figura 7. Eritrocitos y plaquetas; identifica el origen de la microfotografía.*
 
 ### Imagen 8 — Leucocitos observados
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
 
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
 
-![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
 
 *Figura 8. Leucocitos observados; registra los tipos identificables y el origen de cada imagen.*
 
