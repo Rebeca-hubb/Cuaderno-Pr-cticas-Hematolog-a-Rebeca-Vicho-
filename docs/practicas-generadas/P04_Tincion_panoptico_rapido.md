@@ -118,7 +118,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 |---|---|
 | Instrumental | Portaobjetos con frotis P03, puente de tinción, tres recipientes compatibles de boca ancha, papel absorbente, frasco lavador |
 | Equipos | Microscopio óptico; objetivos de 10x, 40x |
-| Reactivos/materiales | [Kit panóptico rápido nº 1 (fijador), nº 2 (eosina) y nº 3 (azul de metileno); agua destilada; EPI (guantes y bata) |
+| Reactivos/materiales | Kit panóptico rápido nº 1 (fijador), nº 2 (eosina) y nº 3 (azul de metileno); agua destilada; EPI (guantes y bata) |
 
 | Residuo previsto | Tipo |
 |---|---|
@@ -256,13 +256,18 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 Reconocer la secuencia funcional de fijación/tinción y evaluar una preparación por contraste, precipitados, artefactos y zona de lectura. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-.......................
+La secuencia funcional de fijación/tinción consiste en 5 inmersiones en cada bote de boca ancha,1º en metanol (fijador), 2º en eosina, 3º en azul de metileno, y, finalmente, inmersión en agua destinada para el lavado. En cada bote se debe sumergir durante unos segundos.
+Tras las inmersiones se deja secar al aire libre.
+
+La zona legible se corresponde con la parte final del cuerpo de la extensión donde, con la configuración del microscopio se consigue un buen contraste y fondo para la observación de las células sanguíneas. No se detectan precipitados, artefactos ni incidencias.
+
+Las células sanguíneas observadas se diferencian de manera evidente y clara, evidenciando la buena calidad de la tinción.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento aplicado a tu frotis de P03 permitió alcanzar el objetivo de obtener una tinción valorable? Justifica tu valoración a partir del resultado observado y señala la limitación que más condicionó la conclusión.
 
-[Escribe aquí tu conclusión.]
+El procedimiento aplicado permitió alcanzar el objetivo previsto, ya que la delicadeza del procedimiento y la calidad de la extensión sanguínea se manifestó en la correcta observación de las células sanguíneas, como se observan en las imágenes del informe.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -270,33 +275,33 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** Considerando que la técnica exige sumergir el portaobjetos 5 veces durante 1 segundo en cada uno de los tres reactivos, ¿qué consecuencias visuales tendría prolongar o reducir significativamente estos tiempos de inmersión?
 
-   [Respuesta del alumnado]
+   El exceso o insuficiencia del tiempo de la inmersión podría provocar que a la hora de la observación las células no tuvieran el contraste necesario (insuficiencia) o no se distinguieran bien por el exceso de colorante.
 
 **2. Interpretación:** Teniendo en cuenta que la eosina (Panóptico n.º 2) tiñe de rosáceo las estructuras básicas y el Panóptico n.º 3 tiñe de azulado las estructuras ácidas, ¿qué orgánulos o tipos celulares concretos presentes en la sangre se deberían ver con cada color?
 
-   [Respuesta del alumnado]
+   Los núcleos se observan de un color azulado y los citoplasmas se observan de color rosáceo.
 
 **3. Conclusiones:** Imagina que concluyes que el resultado anómalo se debió a que la sangre era antigua. ¿Qué pruebas o evidencias visuales de tu observación microscópica te permitieron descartar que el error estuviera en una mala ejecución de la extensión sanguínea inicial?
 
-   [Respuesta del alumnado]
+   En el caso de que la sangre fuera antigua se observarían anomalías en los eritrocitos y descartaría que el resultado anómalo no fue por una mala ejecución porque no se detectarían artefactos ni excesos de tinciones y se observarían las células de un modo homogéneo, permitiendo identificarlas.
 
 **4. Aprendizaje y transferencia:** ¿Qué paso específico del proceso manual (la realización del frotis inicial, tinción, observación) crees que debes seguir perfeccionando para asegurar el éxito en futuras extensiones sanguíneas?
 
-   [Respuesta del alumnado]
+   El paso que debo seguir perfeccionando es la realización del frotis inicial, ya que una buena extensión sanguínea es la base de una buena observación de células al microscopio.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 20/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Agrupamiento | Pareja: Ariadna Seguro y Rebeca Vicho  |
+| Modalidad y origen de evidencia | reactivos del laboratorio y extensión sanguínea de sangre capilar propia |
+| Materiales, equipo o fuente usados | Portaobjetos con frotis P03, puente de tinción, tres recipientes compatibles de boca ancha, papel absorbente, frasco lavador, microscopia óptico, kit panóptico rápido nº 1 (fijador), nº 2 (eosina) y nº 3 (azul de metileno); agua destilada; EPI (guantes y bata) |
+| Controles | Frotis seco según P03: se registra origen y anticoagulante, pues condicionan la interpretación técnica, fabricante, referencia, lote, caducidad, orden, inmersiones y aclarado coinciden con el inserto vigente, se documentan zona legible, contraste, fondo, precipitados, artefactos e incidencias, la tinción valora la calidad técnica de la preparación en esta actividad, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas y las incidencias, resultados no válidos y limitaciones se conservan en el registro |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Ruta de residuos | Material desechable con sangre: Biológicos o infecciosos; Portaobjetos contaminado: Punzocortantes; Papel de filtro: Urbanos o asimilables a los urbanos; Papel con restos de reactivo: no aplica |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
