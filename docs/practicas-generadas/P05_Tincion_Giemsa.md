@@ -122,15 +122,15 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada sobre el frotis de P03 / demostración / simulada / documental; describe]
-- **Origen de la sangre:** [Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura/SES / sangre capilar propia recogida en P03]
-- **Anticoagulante:** [EDTA / heparina / No consta]
-- **Código no identificativo del frotis P03:** [Completa]
+- **Nombre y apellidos:** Rebeca Vicho Píriz
+- **Fecha real de realización:** 30/10/2026
+- **Grupo:** 2º LCB; grupo 3
+- **Pareja de trabajo, si procede:** Pareja: Ariadna Seguro y Rebeca Vicho
+- **Rol o tarea principal:** Preparación del material y adición de solución de Giemsa
+- **Modalidad realmente realizada:** Real autorizada sobre el frotis realizado el mismo día que la tinción
+- **Origen de la sangre:** Sangre capilar propia recogida el día de la tinción.
+- **Anticoagulante:** EDTA
+- **Código no identificativo del frotis:** Rebeca Vicho Píriz; P05; 30/10/2026
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -282,11 +282,11 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P05` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 30/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
+| Agrupamiento | Pareja; Rebeca Vicho y Ariadna Seguro |
+| Modalidad y origen de evidencia | Real autorizada |
+| Origen de sangre y anticoagulante | Sangre capilar propia de P05 |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Resume o enlaza al apartado 9.1] |
