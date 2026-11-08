@@ -301,7 +301,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Materiales, equipo o fuente usados | Portaobjetos con frotis P03, puente de tinción, tres recipientes compatibles de boca ancha, papel absorbente, frasco lavador, microscopia óptico, kit panóptico rápido nº 1 (fijador), nº 2 (eosina) y nº 3 (azul de metileno); agua destilada; EPI (guantes y bata) |
 | Controles | Frotis seco según P03: se registra origen y anticoagulante, pues condicionan la interpretación técnica, fabricante, referencia, lote, caducidad, orden, inmersiones y aclarado coinciden con el inserto vigente, se documentan zona legible, contraste, fondo, precipitados, artefactos e incidencias, la tinción valora la calidad técnica de la preparación en esta actividad, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas y las incidencias, resultados no válidos y limitaciones se conservan en el registro |
 | Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
+| Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P04_Tincion_panoptico_rapido.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
 | Ruta de residuos | Material desechable con sangre: Biológicos o infecciosos; Portaobjetos contaminado: Punzocortantes; Papel de filtro: Urbanos o asimilables a los urbanos; Papel con restos de reactivo: no aplica |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
