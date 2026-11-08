@@ -140,15 +140,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Anota el instrumental previsto en el apartado 4 que utilizaste realmente] |
-| Equipos | [Anota los equipos previstos en el apartado 4 que utilizaste realmente] |
-| Reactivos/materiales | [Anota los reactivos y materiales previstos en el apartado 4 que utilizaste realmente] |
+| Instrumental | Portaobjetos, cristalizador, puente, gradilla y pipeta Pasteur. |
+| Equipos | Temporizador y micropipeta. |
+| Reactivos/materiales | Colorante giemsa, metanol, agua destilada, guantes, bata, papel de filtro, papel de cocina, alcohol, lanceta y capilar. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Material desechable contaminado con sangre] | [Biológicos o infecciosos] |
-| [Portaobjetos roto contaminado, si lo hubiera] | [Punzocortantes] |
-| [Envase no contaminado que el centro permita] | [Urbanos o asimilables a los urbanos] |
+| Papel de filtro y pipeta Pasteur desechables no contaminadas | Urbanos o asimilables a urbanos |
+| Portaobjetos utilizado | Punzocortantes |
+| Capilar sanguíneo utilizado para recoger la muestra | Punzocortantes |
 
 Los restos de Giemsa, metanol y material con reactivo pueden requerir una ruta de residuo químico separada de las tres categorías de la tabla. Comprueba las FDS y las instrucciones del centro; no viertas reactivos al desagüe. Escribe «No aplica» en las filas que no correspondan.
 
@@ -160,9 +160,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe coloración, contraste, fondo, precipitados, artefactos y conservación celular. Remite al origen, anticoagulante y código no identificativo registrados en el apartado 7; anota control e incidencias. No formules diagnósticos.] |
+| Cálculos (si procede) | Se prepararon en un tubo de vidrio 6 ml de mezcla de la tinción, compuesta por 0,6 ml de colorante Giemsa y 5,4 ml de agua, para realizar la tinción de los 3 portaobjetos. |
+| Configuración de equipos (si procede) | No aplica, ya que no se han utilizado equipos que requieran una configuración específica. |
+| Características del producto o resultado final | Se ha realizado el procedimiento de tinción de Giemsa sobre una extensión sanguínea, posteriormente la muestra ha sido observada con el microscopio valorando el resultado de la tinción. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -250,7 +250,7 @@ Interpreta la calidad y las estructuras visibles en la extensión teñida. Relac
 
 ¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
 
-[Escribe aquí tu conclusión.]
+Mediante esta práctica hemos aprendido a realizar una tinción de Giemsa en extensiones sanguíneas, preparando correctamente la mezcla de colorante y agua y siguiendo el procedimiento establecido. Esta técnica permite diferenciar los distintos elementos formes de la sangre mediante sus coloraciones, facilitando su posterior observación e identificación al microscopio. Además, hemos conocido su importancia y utilidad en el estudio hematológico
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -258,19 +258,21 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
 
-   [Respuesta del alumnado]
+   Lo que más influyó en el resultado creo que es la calidad de la extensión sanguínea, ya que sin un buen frotis no se puede llevar a cabo una buena observación al microscopio.
 
 **2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
 
-   [Respuesta del alumnado]
+   Se logra diferenciar a la hora en que se observan las distintas estructuras (ácidas o básicas) teñidas según el colorante por el que tienen afinidad. 
+   Fijan esos colorantes y no otros porque son los más afines a estructuras ácidas (azul de metileno) y básicas (eosina).
 
 **3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
 
-   [Respuesta del alumnado]
+Esta técnica es la elegida para detectar parásitos en sangre periférica debido a su tinción de forma diferencial de los núcleos y estructuras de los parásitos y los componentes de las células sanguíneas, destacándolos claramente sobre el fondo.
 
 **4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
 
-   [Respuesta del alumnado]
+   Al ser productos químicos se debe tener cuidado a la hora de utilizarlos, ya que no pueden entrar en contacto con la piel ni mucosas, por ello se utilizan guantes y se debe hace con delicadeza y agudeza. 
+   Por esto mismo los productos químicos se depositan a un contenedor específicos para ellos que luego será recogido por una empresa externa que llevará a cabo adecuadamente su eliminación.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -282,10 +284,10 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Agrupamiento | Pareja; Rebeca Vicho y Ariadna Seguro |
 | Modalidad y origen de evidencia | Real autorizada |
 | Origen de sangre y anticoagulante | Sangre capilar propia de P05 |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |os 
+| Materiales, equipo o fuente usados | Portaobjetos, cristalizador, puente, gradilla, pipeta Pasteur, temporizador, micropipeta, colorante giemsa, metanol, agua destilada, guantes, bata, papel de filtro, papel de cocina, alcohol, lanceta y capilar |
+| Controles | Código no identificativo, origen y anticoagulante del frotis registrados, fabricante, producto y lote identificados de los reactivos, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas y las incidencias, resultados no válidos y limitaciones se conservan en el registro |
+| Resultado | Apartado 9.1 |
+| Interpretación | Apartado 12 |
+| Incidencias y acciones | Apartado 11 |
+| Ruta de residuos | Papel de filtro y pipeta Pasteur desechables no contaminadas: Urbanos o asimilables a urbanos; Portaobjetos utilizado: Punzocortantes; Capilar sanguíneo utilizado para recoger la muestra: Punzocortantes |
+| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
