@@ -296,7 +296,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Identificador de práctica | `P04` |
 | Fecha | 20/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
-| Agrupamiento | Pareja: Ariadna Seguro y Rebeca Vicho  |
+| Agrupamiento | Trabajo individual |
 | Modalidad y origen de evidencia | reactivos del laboratorio y extensión sanguínea de sangre capilar propia |
 | Materiales, equipo o fuente usados | Portaobjetos con frotis P03, puente de tinción, tres recipientes compatibles de boca ancha, papel absorbente, frasco lavador, microscopia óptico, kit panóptico rápido nº 1 (fijador), nº 2 (eosina) y nº 3 (azul de metileno); agua destilada; EPI (guantes y bata) |
 | Controles | Frotis seco según P03: se registra origen y anticoagulante, pues condicionan la interpretación técnica, fabricante, referencia, lote, caducidad, orden, inmersiones y aclarado coinciden con el inserto vigente, se documentan zona legible, contraste, fondo, precipitados, artefactos e incidencias, la tinción valora la calidad técnica de la preparación en esta actividad, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas y las incidencias, resultados no válidos y limitaciones se conservan en el registro |
