@@ -96,12 +96,12 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
+- **Nombre y apellidos:** Rebeca Vicho Píriz
+- **Fecha real de realización:** 10/11/2026
+- **Grupo:** 2º LCB, grupo 3
+- **Pareja de trabajo, si procede:** Trabajo en pareja: Cristina Manzano y Rebeca Vicho
 - **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
+- **Modalidad realmente realizada:** Real autorizada
 - **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -315,14 +315,14 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P06` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 10/11/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | Pareja: Cristina Manzano y Rebeca Vicho |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Resultado | Apartado 9.1 |
+| Interpretación | Apartado 12 |
+| Incidencias y acciones | Apartado 11 |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
