@@ -292,4 +292,4 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Interpretación | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s |
 | Incidencias y acciones | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P01_Osmosis_en_patata_modelo_de_tonicidad.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante |
 | Ruta de residuos | Todos los residuos se consideran asimilables a urbanos |
-| Estado de entrega | Pendiente de revisión |
+| Estado de entrega | Entregado |
