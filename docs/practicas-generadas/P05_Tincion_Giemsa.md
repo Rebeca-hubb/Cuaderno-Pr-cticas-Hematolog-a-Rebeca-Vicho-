@@ -217,7 +217,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 *Figura 6. Aspecto general de la extensión teñida y seca; identifica su origen y modalidad.*
 
 ### Imagen 7 — Eritrocito y plaquetas
-![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
+![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_plaquetas.jpg)
+![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito.jpg)
 
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
 - **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
@@ -226,8 +227,11 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 *Figura 7. Eritrocitos y plaquetas; identifica el origen de la microfotografía.*
 
 ### Imagen 8 — Leucocitos observados
-![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
-
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_neutrófilos.jpg)
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_eosinófilos.jpg)
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_monocitos.jpg)
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_basófilos.jpg)
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_linfocitos.jpg)
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
 
@@ -244,7 +248,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-...................................
+La calidad y las estructuras observadas de la extensión sanguínea tras la tinción de Giemsa realizada son óptimas, ya que permite tanto el recuento como observar la morfología de los distintos tipos celulares. 
+El buen estado del producto (Giemsa), los controles a la hora de realizar la solución de Giemsa y la preparación de una extensión sanguínea óptima han sido claves para que permitiera los resultados obtenidos mencionados anteriormente.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
