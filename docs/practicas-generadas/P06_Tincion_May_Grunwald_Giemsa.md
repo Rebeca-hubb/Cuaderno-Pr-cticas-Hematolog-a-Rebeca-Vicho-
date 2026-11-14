@@ -118,7 +118,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Lanceta | Punzocortantes |
+| Tubo capilar con EDTA | Punzocortantes |
+| Papel de filtro salpicado con restos de sangre | Biológico |
+| Papel absorbente con sangre propia | Biológico |
+| Pipeta Pasteur | Residuos químicos |
+| Punta de micropipeta | Residuos químicos |
+| Papeles y materiales no contaminados | Asimilable a residuos urbanos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
