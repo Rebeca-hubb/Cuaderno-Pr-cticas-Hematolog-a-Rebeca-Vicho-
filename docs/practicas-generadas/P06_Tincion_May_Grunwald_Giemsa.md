@@ -112,9 +112,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | El instrumental usado es: gradilla, tubo de ensayo, puntas de pipeta, cristalizador, puente, portaobjetos, vaso de precipitados, tubo capilar y recipiente para deshechar las puntas de pipeta. |
+| Equipos | Micropipeta y microscopio óptico. |
+| Reactivos/materiales | Como reactivos hemos usado: May Grunwald y Giemsa además de alcohol y agua destilada. Los materiales aplicados en estas prácticas son: papel de filtro, papel absorbente, lancetas y pipeta Pasteur. |
 
 | Residuo previsto | Tipo |
 |---|---|
