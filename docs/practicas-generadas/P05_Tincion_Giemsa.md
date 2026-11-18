@@ -129,7 +129,7 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 - **Rol o tarea principal:** Preparación del material y adición de solución de Giemsa
 - **Modalidad realmente realizada:** Real autorizada sobre el frotis realizado el mismo día que la tinción
 - **Origen de la sangre:** Sangre capilar propia recogida el día de la tinción.
-- **Anticoagulante:** EDTA
+- **Anticoagulante:** Heparina
 - **Código no identificativo del frotis:** Rebeca Vicho Píriz; P05; 30/10/2026
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
