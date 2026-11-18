@@ -275,7 +275,6 @@ A partir de la preparación observada, indica qué células o estructuras celula
 |---|---|---|
 | Eritrocito | Rosa asalmonado o rojizo pálido. | La hemoglobina es una proteína básica con alta afinidad por la eosina Y (colorante ácido/aniónico). |
 | Neutrófilo | Púrpura (núcleo multi lobulado) y lila muy fino (gránulos) | Presentan afinidad intermedia por ambos colorantes gracias al efecto Romanowsky. |
-| Eosinófilo | Naranja rojizo brillante (gránulos gruesos) | Contienen proteínas básicas que fijan intensamente la eosina Y (colorante ácido). |
 | Monocito | Azul grisáceo amplio (citoplasma) y violeta oscuro (núcleo) | Combinación de afinidad por los colorantes ácidos y básicos de la mezcla de Giemsa. |
 | Linfocito | Azul celeste claro (citoplasma) y violeta oscuro (núcleo) | El abundante ARN ribosómico del citoplasma atrae al azul de metileno (básico). |
 | Plaquetas | Púrpura violáceo central con halo azul pálido | Los gránulos centrales fijan los azures y el citoplasma periférico fija el azul de metileno. |
