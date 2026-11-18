@@ -102,7 +102,7 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 - **Pareja de trabajo, si procede:** Trabajo en pareja: Cristina Manzano y Rebeca Vicho
 - **Rol o tarea principal:** Realizar la tinción de May-Grünwanld-Giemsa.
 - **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Código o descripción del material/dataset:** Frotis sanguíneo de sangre capilar propia.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
