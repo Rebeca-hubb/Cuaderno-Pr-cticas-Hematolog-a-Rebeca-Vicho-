@@ -314,11 +314,11 @@ La medida más eficaz es utilizar guantes, bata y gafas de protección durante l
 | Fecha | 10/11/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento | Pareja: Cristina Manzano y Rebeca Vicho |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Modalidad y origen de evidencia | Real autorizada, sangre capilar propia. |
+| Materiales, equipo o fuente usados | Equipos: Micropipeta y microscopio óptico; Reactivos/materiales: May Grunwald y Giemsa además de alcohol y agua destilada, papel de filtro, papel absorbente, lancetas y pipeta Pasteur. |
+| Controles | Extensión homogénea y correctamente ejecutada, con **cabeza, cuerpo y cola** reconocibles, zona de lectura con distribución adecuada de células y sin acumulaciones o defectos que impidan la observación, preparación de la solución de trabajo de Giemsa en el momento de uso, según el fabricante y la práctica P05; reactivos identificados, vigentes y correctamente conservados, aplicación uniforme de May-Grünwald y Giemsa, respetando secuencia y tiempos indicados; lavado suficiente y secado completo al aire, tinción nítida y diferencial, con contraste adecuado entre los elementos formes y el fondo, sin precipitados, contaminación ni coloración excesiva que dificulte la morfología, observación de una zona representativa de la extensión y registro de los elementos formes identificados, su aspecto y coloración, anota incidencias o defectos observados y valora su posible efecto sobre la calidad de la preparación y la interpretación. |
 | Resultado | Apartado 9.1 |
 | Interpretación | Apartado 12 |
 | Incidencias y acciones | Apartado 11 |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Ruta de residuos | Lanceta: Punzocortantes; Tubo capilar con EDTA: Punzocortantes; Papel de filtro salpicado con restos de sangre: Biológico; Papel absorbente con sangre propia: Biológico; Pipeta Pasteur: Residuos químicos; Punta de micropipeta: Residuos químicos; Papeles y materiales no contaminados: Asimilable a residuos urbanos |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
