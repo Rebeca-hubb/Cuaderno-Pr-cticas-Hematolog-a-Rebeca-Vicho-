@@ -106,7 +106,7 @@ El frotis sanguíneo debe proceder de la [preparación P03](P03_Preparacion_exte
 - **Pareja de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal:** Realizar la tinción de panóptico rápido en una extensión sanguínea.
 - **Modalidad realmente realizada:** Real autorizada; se realizó la tinción de forma real con los reactivos necesarios sobre una extensión sanguínea.
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Código o descripción del material/dataset:** Frotis sanguíneo de sangre capilar propia y reactivos para realizar la tinción de panóptico rápido.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
