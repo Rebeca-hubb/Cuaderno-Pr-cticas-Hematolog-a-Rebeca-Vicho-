@@ -197,7 +197,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 Campo	Registro del alumnado
 Identificador de práctica	P08
-Fecha	19/11/2026
+Fecha	[dd/mm/aaaa]
 UD / RA / CE	UD4 / RA03 / CE03.d, CE03.g
 Agrupamiento	[Individual / pareja; especifica]
 Modalidad y origen de evidencia	[Completa]
