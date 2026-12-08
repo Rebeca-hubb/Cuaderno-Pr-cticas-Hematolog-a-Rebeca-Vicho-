@@ -204,7 +204,6 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
 - **Pie de foto:** Se observa el depósito de la solución de Giemsa sobre las extensiones sanguíneas tras aplicar y dejar secar el metanol. La solución debe cubrir toda la extensión.
 
-
 *Figura 5. Aplicación de Giemsa; indica la modalidad y la procedencia de la imagen.*
 
 ### Imagen 6 — Extensión teñida y seca
@@ -213,7 +212,6 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
 - **Pie de foto:** Se observa la extensión teñida con Giemsa ya preparada y seca, visualizándose una capa fina de color violáceo.
 
-
 *Figura 6. Aspecto general de la extensión teñida y seca; identifica su origen y modalidad.*
 
 ### Imagen 7 — Eritrocito y plaquetas
@@ -221,7 +219,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito.jpg)
 
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
-- **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
+- **Pie de foto:** Se observa en la primera imagen plaqueta y en la segunda imagen eritrocito de la extensión realizada anteriormente observados a el aumento de 40x.
 
 
 *Figura 7. Eritrocitos y plaquetas; identifica el origen de la microfotografía.*
@@ -233,7 +231,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_basófilos.jpg)
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_linfocitos.jpg)
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
-- **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
+- **Pie de foto:** Se observa en la primera imagen: neutrófilo, en la segunda imagen: eosinófilo, en la tercera: monocito; en la cuarta: basófilo y en la quinta: linfocito. Proceden de la extensión realizada anteriormente observados a el aumento de 40x.
 
 
 *Figura 8. Leucocitos observados; registra los tipos identificables y el origen de cada imagen.*
