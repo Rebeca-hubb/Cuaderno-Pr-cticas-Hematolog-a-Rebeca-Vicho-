@@ -75,30 +75,32 @@ OMS, Laboratory biosafety manual, 4.ª edición (2020; consulta: 19/11/2026). Ma
 El procedimiento específico debe quedar contrastado con el modelo de cámara, el cubreobjetos y las instrucciones del fabricante. También deben confirmarse el diluyente, la toma capilar, el criterio de concordancia y la gestión de residuos antes de autorizar el trabajo húmedo.
 Tu cuaderno de prácticas
 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
-Nombre y apellidos: [Escribe tu nombre y apellidos]
-Fecha real de realización: [dd/mm/aaaa]
-Grupo: [Indica tu grupo]
-Pareja de trabajo, si procede: [Indica el nombre o «Trabajo individual»]
-Rol o tarea principal: [Describe tu participación]
-Modalidad realmente realizada: [Real autorizada / demostración / simulada / documental; describe]
-Código o descripción del material/dataset: [Completa sin incluir datos personales o clínicos]
+Nombre y apellidos: Rebeca Vicho Píriz.
+Fecha real de realización: 19/11/2026
+Grupo: Grupo 3; 2ºLCB
+Pareja de trabajo, si procede: Trabajo en pareja: Cristina Manzano y Rebeca Vicho.
+Rol o tarea principal: Recuento en la cámara de Neubauer.
+Modalidad realmente realizada: Real autorizada
+Código o descripción del material/dataset: Material obtenido de sangre capilar propia.
 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 8.1 Verificación previa
 Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No aplica» cuando corresponda. Para cada residuo, selecciona uno de los tres tipos indicados; confirma su gestión según las instrucciones del centro.
 Elemento
 Listado del alumnado
 Instrumental
-[Enumera el instrumental que vas a utilizar]
+Cámara Improved Neubauer y cubreobjetos específico; micropipeta de volumen adecuado y puntas; tubos para preparar la dilución
 Equipos
-[Enumera los equipos que vas a utilizar]
+Microscopio óptico.
 Reactivos/materiales
-[Enumera los reactivos y materiales que vas a utilizar]
+Líquido de Hayem y sangre capilar propia.
 
 
 Residuo previsto
 Tipo
-[Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»]
-[Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos]
+Dilución 1:200 
+Urbanos/asimilables a urbanos.
+Cubreobjetos
+Cortopunzantes.
 
 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 9.1 Registro de observaciones y cálculos
@@ -108,7 +110,7 @@ Registro del alumnado
 Cálculos (si procede)
 [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico]
 Configuración de equipos (si procede)
-[Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda]
+Se configura el microscopio óptico 
 Características del producto o resultado final
 [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones]
 
