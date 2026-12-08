@@ -70,13 +70,13 @@ Los volúmenes y tiempos de la secuencia de partida requieren confirmación en e
 Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma que el inserto, la etiqueta o las instrucciones del fabricante admiten la secuencia propuesta; si no, aplica el método indicado por el fabricante o utiliza una preparación ya teñida o una imagen autorizada.
 # Tu cuaderno de prácticas
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Nombre y apellidos:** Rebeca Vicho Píriz
 - **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Tinción real supervisada / demostración / imagen docente; describe]
-- **Origen de la muestra:** [Muestra residual cedida para docencia por el Banco de Sangre de Extremadura / sangre capilar propia / frotis docente]
+- **Grupo:** Grupo 3; 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual.
+- **Rol o tarea principal:** Todo el procedimiento de la tinción y observación de los elementos formes en la sangre capilar propia. 
+- **Modalidad realmente realizada:** Tinción real supervisada
+- **Origen de la muestra:** Sangre capilar propia.
 - **Código no identificativo y anticoagulante:** [Completa lo que conste, sin copiar datos personales o clínicos]
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 ### 8.1 Verificación previa
@@ -84,7 +84,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 | Elemento | Listado del alumnado |
 |---|---|
 | Instrumental |  |
-| Equipos |  |
+| Equipos | Microscopio óptico |
 | Reactivos/materiales |  |
 | Residuo previsto | Tipo |
 |---|---|
