@@ -200,7 +200,7 @@ Responde individualmente a partir del caso que elegiste.
 | Materiales, equipo o fuente usados | Ayuda de la inteligencia artificial, conocimientos propios y se utilizó hoja de conteo auxiliar. |
 | Controles | Se completa una sola tabla; se respetan las cuatro entradas, las unidades y el redondeo a una cifra decimal, RBC × VCM debe ser coherente con el Hct facilitado, teniendo en cuenta el redondeo, RDW-CV se expresa en porcentaje; DE_VCM se conserva en fL y no se presenta como resultado calculado, las causas se redactan como posibilidades; los datos ficticios no se presentan como informe ni diagnóstico y se identifican las limitaciones por ausencia de edad, sexo, reticulocitos, morfología y pruebas etiológicas. |
 | Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
-| Interpretación | Apartado 12 |
+| Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11 ](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos | Papel auxiliar: asimilables a urbanos. |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
