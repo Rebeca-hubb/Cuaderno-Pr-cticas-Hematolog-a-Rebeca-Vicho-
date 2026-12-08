@@ -228,10 +228,9 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_neutrófilos.jpg)
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_eosinófilos.jpg)
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_monocitos.jpg)
-![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_basófilos.jpg)
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_linfocitos.jpg)
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
-- **Pie de foto:** Se observa en la primera imagen: neutrófilo, en la segunda imagen: eosinófilo, en la tercera: monocito; en la cuarta: basófilo y en la quinta: linfocito. Proceden de la extensión realizada anteriormente observados a el aumento de 40x.
+- **Pie de foto:** Se observa en la primera imagen: neutrófilo, en la segunda imagen: eosinófilo, en la tercera: monocito y en la cuarta: linfocitos. No se observaron basófilos. Proceden de la extensión realizada anteriormente observados a el aumento de 40x.
 
 
 *Figura 8. Leucocitos observados; registra los tipos identificables y el origen de cada imagen.*
@@ -293,4 +292,4 @@ Esta técnica es la elegida para detectar parásitos en sangre periférica debid
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Papel de filtro y pipeta Pasteur desechables no contaminadas: Urbanos o asimilables a urbanos; Portaobjetos utilizado: Punzocortantes; Capilar sanguíneo utilizado para recoger la muestra: Punzocortantes |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
