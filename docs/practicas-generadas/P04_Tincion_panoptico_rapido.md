@@ -213,7 +213,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 ### Imagen 8 — Imagen microscópica de eosinófilo
 
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** Microfotografía procede de la preparación propia. Se ha utilizado el aumento de 40x + ampliación de la cámara al tomar la fotografía.
+- **Pie de foto:** No se observó ningún eosinófilo en la extensión sanguínea.
 
 ![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_08_eosinofilo.jpg)
 
