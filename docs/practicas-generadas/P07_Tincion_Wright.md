@@ -205,7 +205,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con Wright.
 - **Pie de foto:** Fotografia que señala a pequeños elementos que se refieren a plaquetas.
 - **Imagen del alumnado:** Imagen propia
-![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/P07_12_plaqueta.jpg)
+![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/Plaqueta.jpg)
 *Figura 12. Plaqueta observada; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
 ### Imagen 13 — Gestión de residuos de colorantes
