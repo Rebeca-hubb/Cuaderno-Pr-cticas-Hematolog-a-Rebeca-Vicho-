@@ -146,25 +146,21 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 ![Documenta los materiales y la preparación inicial de la actividad asignada.](../assets/P06/P06_01_preparacion.jpg)
 
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-
+- **Pie de foto:** Se observan todos los materiales sobre el papel de filtro dispuestos de forma organizada para realizar la actividad propuesta. 
 *Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
 
 ### Imagen 2 — Extensión sanguínea
 ![Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.](../assets/P06/P06_02_extension_sanguinea.jpg)
 
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
-- **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-
-
+- **Pie de foto:** Mediante el método aprendido en la práctica 03 de hematología se realiza una extensión sanguínea para su posterior tinción. Debe contener una zona óptima donde los distintos tipos celulares de la sangre se observan juntos pero sin apilarse, además de verse una extensión con forma de dedo.
 *Figura 2. Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 3 — Procedimiento de tinción: adición de May-Grünwald
 ![Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.](../assets/P06/P06_03_adicion_may_grunwald.jpg)
 
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
-- **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-
+- **Pie de foto:** Se observa la adición del colorante May-Günwald sobre los frotis preparados dispuestos sobre un cristalizador.
 
 *Figura 3. Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
