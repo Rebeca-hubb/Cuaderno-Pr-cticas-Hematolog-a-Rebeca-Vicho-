@@ -124,13 +124,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Cámara Improved Neubauer y cubreobjetos específico; micropipeta de volumen adecuado y puntas; tubos para preparar la dilución |
+| Equipos | Microscopio óptico |
+| Reactivos/materiales | Agua destilada, líquido de Hayem, capilar heparinizado, sangre capilar propia. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Capilar con sangre capilar | Biológicos o infecciosos |
+| Cubreobjetos | Punzocortantes |
+| Papel de filtro | Asimilables a urbanos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,9 +142,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
+| Cálculos (si procede) | Se hizo el recuento en 5 cuadrados: en el cuadrado superior izquierdo se contaron 62 hematíes, en el superior derecho se contaron 46 hematíes, en el inferior izquierdo fueron 24 eritrocitos, en el inferior derecho hubo un total de 37 eritrocitos, y en el central se registraron 26 eritrocitos. Sumando todos los eritrocitos de los 5 cuadrados obtenemos un total de 195 glóbulos rojos (N). Sabiendo que se realizó una dilución 1:200 (dando un factor de dilución de 10 000) y que la fórmula eritrocitaria es **hematíes/µL = N × D / 0,02 mm³**, los hematíes por µL en mi recuento serían 97 500 000 aplicando la fórmula. Esto es lo mismo que decir que hay 97,5 hematíes/L |
+| Configuración de equipos (si procede) | Al utilizar un microscopio óptico se necesita la configuración de forma correcta, tanto del condensador, de la fuente de luz y de los propios objetivos, enfocando con el macrómetro y el micrómetro para obtener una buena visualización de los campos. Además, en esta práctica juegan un papel muy importante los tornillos de movimiento de la platina, ya que se necesita ir moviendo la cámara de Neubauer para centrarla en el cuadrante necesario para realizar el recuento. |
+| Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones]   |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -263,14 +265,14 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 19/11/2026 |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Agrupamiento | Pareja: Cristina Manzano y Rebeca Vicho |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | --------- |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Resultado | Apartado 9.1 |
+| Interpretación | Apartado 12 |
+| Incidencias y acciones | Apartado 11 |
+| Ruta de residuos | Capilar con sangre capilar: Biológicos o infecciosos; Cubreobjetos: Punzocortantes; Papel de filtro: Asimilables a urbanos |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
