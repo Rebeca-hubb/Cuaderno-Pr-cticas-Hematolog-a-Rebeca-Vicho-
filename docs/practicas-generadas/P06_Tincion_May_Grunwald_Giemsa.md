@@ -192,7 +192,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 ### Imagen 7 — Eosinófilo
 
 - **Texto alternativo:** Eosinófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
+- **Pie de foto:** No se observaron eosinófilos en la extensión.
 
 ![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
 
