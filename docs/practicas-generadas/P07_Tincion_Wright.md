@@ -171,17 +171,17 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 ### Imagen 8 — Eosinófilo
 - **Archivo previsto:** `../assets/P07/P07_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Fotografia que señala un pequeño elemento que se refiere a un Eosinófilo. Creo que puede ser un eosinófilo, pero no estoy segura del todo.
-- **Imagen del alumnado:** Imagen propia
+- **Pie de foto:** No se observan eosinófilos en la extensión realizada.
+- **Imagen del alumnado:** -
 ![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_08_eosinofilo.jpg)
 *Figura 8. Eosinófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
 ### Imagen 9 — Basófilo
 - **Archivo previsto:** `../assets/P07/P07_09_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** No encontrado
-- **Imagen del alumnado:** No aplica
-![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_09_basofilo.jpg)
+- **Pie de foto:** Se observa célula cuyos gránulos dificultan la visualización de su núcleo, el basófilo.
+- **Imagen del alumnado:** Imagen propia
+![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/Basófilo.jpg)
 *Figura 9. Basófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
 ### Imagen 10 — Monocito
@@ -197,7 +197,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con Wright.
 - **Pie de foto:** Fotografia que señala un pequeño elemento que se refiere a un Linfocito.
 - **Imagen del alumnado:** Imagen propia
-![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_11_linfocito.jpg)
+![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/Linfocito.jpg)
 *Figura 11. Linfocito observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
 ### Imagen 12 — Plaqueta
