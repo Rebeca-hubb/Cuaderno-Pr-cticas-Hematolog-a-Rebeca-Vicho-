@@ -108,13 +108,13 @@ El procedimiento específico debe quedar contrastado con el modelo de cámara, e
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Rebeca Vicho Píriz
+- **Fecha real de realización:** 19/11/2026
+- **Grupo:** Grupo 3; 2ºLCB
+- **Pareja de trabajo, si procede:** Trabajo en parejas: Cristina Manzano y Rebeca Vicho.
+- **Rol o tarea principal:** Recuento de eritrocitos
+- **Modalidad realmente realizada:** Real autorizada
+- **Código o descripción del material/dataset:** No aplica
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
