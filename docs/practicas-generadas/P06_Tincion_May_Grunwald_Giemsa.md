@@ -168,7 +168,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 ![Extensión sanguínea teñida y seca, preparada para su observación microscópica.](../assets/P06/P06_04_extension_tenida.jpg)
 
 - **Texto alternativo:** Extensión sanguínea teñida y seca, preparada para su observación microscópica.
-- **Pie de foto:** [Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa la extensión sanguínea seca y teñida, lista para observarla al microscopio óptico. Puede verse a simple vista que se ha conseguido una buena captación del colorante y un buen lavado, ya que no se ven excesos de tintes.
 
 
 *Figura 4. Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad; evita inferencias diagnósticas.*
@@ -177,28 +177,22 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 ![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
 
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 
 *Figura 5. Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 6 — Neutrófilo
 
-- **Archivo previsto:** `../assets/P06/P06_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 ![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
 
 *Figura 6. Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 7 — Eosinófilo
 
-- **Archivo previsto:** `../assets/P06/P06_07_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 
 ![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
 
@@ -206,43 +200,32 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 8 — Basófilo
 
-- **Archivo previsto:** `../assets/P06/P06_08_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 ![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
 
 *Figura 8. Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 9 — Monocito
 
-- **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 ![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
 
 *Figura 9. Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 10 — Linfocito
 
-- **Archivo previsto:** `../assets/P06/P06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 ![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
 
 *Figura 10. Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 11 — Plaqueta
 
-- **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** La imagen procede de una tinción de una compañera de equipo debido a la falta de tiempo para la observación de la extensión propia.
 
 ![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
 
