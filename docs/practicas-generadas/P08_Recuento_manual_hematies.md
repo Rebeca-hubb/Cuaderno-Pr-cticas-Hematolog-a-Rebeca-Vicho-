@@ -173,7 +173,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Se carga la cámara con mucho cuidado y pulso entre el cubreobjetos y la hendidura de 0,1 mm de profundidad de la cámara. No se observan burbujas y el llenado es el adecuado y de forma correcta. 
 - **Imagen del alumnado:** Compartida con la pareja.
 
-![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/IMG-20261209-WA0051jpg)
+![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/IMG-20261209-WA0051.jpg)
 
 ### Imagen 4 — Cuadrante 1
 
