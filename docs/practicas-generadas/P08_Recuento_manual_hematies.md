@@ -285,7 +285,7 @@ Si tuviera que explicarle esta práctica a un compañero que nunca ha utilizado 
 | Modalidad y origen de evidencia | Real autorizada |
 | Materiales, equipo o fuente usados | Instrumental: Cámara Improved Neubauer y cubreobjetos específico; micropipeta de volumen adecuado y puntas, tubos para preparar la dilución; Equipos: Microscopio óptico; Reactivos/materiales: Líquido de Hayem, lanceta, sangre capilar propia, kit de limpieza de lentes de microscopio |
 | Controles | Identificación codificada y autorización documentada; dilución, modelo de cámara, áreas, profundidad y regla de bordes registrados, distribución uniforme, carga correcta, cinco cuadrados y ambos lados anotados; concordancia valorada con el criterio del procedimiento específico; fórmula, factor y unidades comprobados, la fuente y la modalidad de cada imagen, registro o dato quedan identificadas, los datos simulados no se presentan como resultados de paciente ni como ejecución del alumnado y las incidencias, resultados no válidos y limitaciones se conservan en el registro. |
-| Resultado | Apartado 9.1 |
+| Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | Apartado 11 |
 | Ruta de residuos | Capilar con sangre capilar: Biológicos o infecciosos; Cubreobjetos: Punzocortantes; Papel de filtro: Asimilables a urbanos |
