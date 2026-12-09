@@ -112,65 +112,46 @@ Se utiliza hoja de conteo auxiliar.
 Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticios y no se modifican. En las demás celdas vacías, escribe el nombre, la definición y la fórmula con sus unidades; en parámetros de entrada indica «dato facilitado/no se calcula». Calcula el valor solo cuando no esté proporcionado. Redondea los resultados a una cifra decimal.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
-| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
-| Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
-### Caso A
-| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
-|---|---|---|---|---|
-| RBC |  |  |  | 3,60 × 10¹²/L |
-| Hb |  |  |  | 80 g/L |
-| Hct |  |  |  | 28 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
-| RDW-CV |  |  |  |  |
-### Caso B
-| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
-|---|---|---|---|---|
-| RBC |  |  |  | 2,70 × 10¹²/L |
-| Hb |  |  |  | 100 g/L |
-| Hct |  |  |  | 30 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 19,0 fL |
-| RDW-CV |  |  |  |  |
+| Cálculos (si procede) | Se han calculado los índices eritrocitarios VCM, HCM, CHCM y RDW-CV correspondientes al caso C |
+
+| Configuración de equipos (si procede) | No aplica, ya que no se ha utilizado ningún analizador. Se ha empleado una calculadora como recurso documental.
+
+| Características del producto o resultado final | Se obtiene un patrón normocítico y normocrómico, con valores disminuidos de hemoglobina y hematocrito. |
+
 ### Caso C
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,20 × 10¹²/L |
-| Hb |  |  |  | 96 g/L |
-| Hct |  |  |  | 29 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 11,5 fL |
-| RDW-CV |  |  |  |  |
-### Caso D
-| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
-|---|---|---|---|---|
-| RBC |  |  |  | 6,30 × 10¹²/L |
-| Hb |  |  |  | 185 g/L |
-| Hct |  |  |  | 56 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 12,2 fL |
-| RDW-CV |  |  |  |  |
-## 10. Evidencias visuales [PROFESOR · FIJO]
-La actividad es documental y no requiere fotografías de muestras, equipos ni procedimientos. La tabla del caso elegida y completada en el apartado 9.1 es la evidencia visual y numérica del trabajo; no añadas imágenes que repitan esos datos ni representaciones de histogramas que no se hayan facilitado.
+| RBC | Recuento de eritrocitos | Número de glóbulos rojos presentes por litro de sangre.| Dato facilitado; no se calcula. | 3,20 × 10¹²/L |
+| Hb | Hemoglobina | Concentración de hemoglobina presente en la sangre. | Dato facilitado; no se calcula. | 96 g/L |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los eritrocitos. | Dato facilitado; no se calcula. | 29 % |
+| VCM | Volumen corpuscular medio | Indica el volumen medio de los eritrocitos. | (Hct × 10) / RBC | 90,6 fL |
+| HCM | Hemoglobina corpuscular media | Indica la cantidad media de hemoglobina que contiene cada eritrocito. | Hb / RBC | 30,0 pg |
+| CHCM | Concentración de hemoglobina corpuscular media | Indica la concentración media de hemoglobina en el volumen de eritrocitos.| (Hb × 100) / Hct | 331,0 g/L |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |Mide la dispersión de los volúmenes de los eritrocitos respecto a la media.| Dato facilitado; no se calcula. | 11,5 fL |
+| RDW-CV | Amplitud de distribución eritrocitaria | Expresa la variabilidad del tamaño de los eritrocitos en porcentaje. | (DE_VCM / VCM) × 100 |12,7 %|
+
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
 |No se detectaron incidencias | - | - | No |
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
-[Escribe aquí tu interpretación técnica.]
+Cálculos: 
+- VCM = 29 × 10 / 3,20 = 90,6 fL
+- HCM = 96 / 3,20 = 30,0 pg
+- CHCM = 96 / 0,29 = 331,0 g/L
+- RDW-CV = 11,5 / 90,6 × 100 = 12,7 %
+- RBC × VCM ≈ 29 %, coherente con el Hct.
+
+**Interpretación**: 
+El VCM (80–100 fL) indica un caso normocítico, la CHCM (>300 g/L) una concentración de Hb normal (normocrómico) y el RDW-CV (dentro de 11,5–15,7 %) ausencia de anisocitosis relevante. Hb, Hct y RBC están por debajo de los intervalos adultos orientativos en ambos sexos (Hb ≈ 120–175 g/L, Hct ≈ 36–52 %, RBC ≈ 3,8–6,0 × 10¹²/L), lo que corresponde a anemia y no a eritrocitosis. El patrón es el de una anemia normocítica y normocrómica sin anisocitosis relevante, sin que esto constituya un diagnóstico: faltan sexo, edad, reticulocitos, frotis y pruebas etiológicas.
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 ¿Has alcanzado el objetivo de calcular e interpretar el hemograma de serie roja del caso elegido? Justifica tu valoración a partir del patrón identificado, menciona patologías o causas que pueden cursar con él y explica por qué el hemograma aislado no permite establecer un diagnóstico.
-[Escribe aquí tu conclusión.]
+Sí, he alcanzado el objetivo: he calculado VCM (90,6 fL), HCM (30,0 pg), CHCM (331,0 g/L) y RDW-CV (12,7 %), he comprobado la coherencia con el Hct y he identificado una anemia normocítica y normocrómica sin anisocitosis relevante, con Hb, Hct y RBC por debajo de los intervalos adultos orientativos.
+
+Este patrón puede cursar con anemia de enfermedad crónica o inflamatoria, enfermedad renal crónica, pérdida hemática aguda, fases iniciales de déficit de hierro, déficits mixtos, hemólisis, hipoproliferación medular o hipotiroidismo.
+
+El hemograma aislado no permite diagnosticar porque los índices son promedios que no describen la morfología completa, porque un mismo patrón es compatible con muchas causas y porque faltan datos como sexo, edad, reticulocitos, frotis, estudio del hierro, B12, folato, función renal y clínica.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 Responde individualmente a partir del caso que elegiste.
 
@@ -203,4 +184,4 @@ Responde individualmente a partir del caso que elegiste.
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11 ](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos | Papel auxiliar: asimilables a urbanos. |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
