@@ -235,8 +235,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 ![Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P06/P06_12_gestion_residuos_colorantes.jpg)
 
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-
+- **Pie de foto:** Se observa la eliminación del reactivo en su contenedor (garrafa de plástico) específico para los residuos químicos.
 
 *Figura 12. Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -299,4 +298,4 @@ La medida más eficaz es utilizar guantes, bata y gafas de protección durante l
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Hematolog-a-Rebeca-Vicho-/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Lanceta: Punzocortantes; Tubo capilar con EDTA: Punzocortantes; Papel de filtro salpicado con restos de sangre: Biológico; Papel absorbente con sangre propia: Biológico; Pipeta Pasteur: Residuos químicos; Punta de micropipeta: Residuos químicos; Papeles y materiales no contaminados: Asimilable a residuos urbanos |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
